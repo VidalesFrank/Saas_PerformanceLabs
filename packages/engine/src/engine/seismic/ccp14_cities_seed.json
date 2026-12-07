@@ -1,0 +1,529 @@
+{
+  "_meta": {
+    "fuente": "CCP-14 Figuras 3.10.2.1-1/2/3 — calibrado por el ingeniero via region # de cada mapa",
+    "periodo_retorno_anos": 1000,
+    "probabilidad_excedencia_75a": 0.07,
+    "unidades": "PGA, Ss, S1 en fraccion de g (adimensional)",
+    "estado": "SEED calibrado: 32/32 ciudades con _calibrado=true.",
+    "metodo": "Para cada ciudad, el ingeniero lee la REGION (# del 1 al N) en la que la ciudad cae en cada uno de los 3 mapas. La herramienta hace lookup via ZONE_VALUES de ccp14_digitize_maps.py.",
+    "region_a_valor": {
+      "PGA": "1→0.05, 2→0.10, 3→0.15, 4→0.20, 5→0.25, 6→0.30, 7→0.35, 8→0.40, 9→0.45, 10→0.50, 11→0.55",
+      "Ss": "1→0.10, 2→0.20, 3→0.30, 4→0.40, 5→0.50, 6→0.60, 7→0.70, 8→0.80, 9→0.90, 10→1.00, 11→1.10, 12→1.20, 13→1.30",
+      "S1": "1→0.05, 2→0.10, 3→0.15, 4→0.20, 5→0.25, 6→0.30, 7→0.35, 8→0.40, 9→0.45, 10→0.50, 11→0.55, 12→0.60, 13→0.65, 14→0.70, 15→0.75"
+    }
+  },
+  "municipios": {
+    "bogota": {
+      "nombre": "Bogotá D.C.",
+      "departamento": "Cundinamarca",
+      "code_dane": 11001,
+      "lat": 4.711,
+      "lon": -74.0721,
+      "PGA": 0.25,
+      "Ss": 0.6,
+      "S1": 0.3,
+      "_calibrado": true,
+      "_regiones": {
+        "PGA": 5,
+        "Ss": 6,
+        "S1": 6
+      }
+    },
+    "medellin": {
+      "nombre": "Medellín",
+      "departamento": "Antioquia",
+      "code_dane": 5001,
+      "lat": 6.2442,
+      "lon": -75.5812,
+      "PGA": 0.2,
+      "Ss": 0.5,
+      "S1": 0.25,
+      "_calibrado": true,
+      "_regiones": {
+        "PGA": 4,
+        "Ss": 5,
+        "S1": 5
+      }
+    },
+    "cali": {
+      "nombre": "Cali",
+      "departamento": "Valle del Cauca",
+      "code_dane": 76001,
+      "lat": 3.4516,
+      "lon": -76.532,
+      "PGA": 0.3,
+      "Ss": 0.6,
+      "S1": 0.3,
+      "_calibrado": true,
+      "_regiones": {
+        "PGA": 6,
+        "Ss": 6,
+        "S1": 6
+      }
+    },
+    "barranquilla": {
+      "nombre": "Barranquilla",
+      "departamento": "Atlántico",
+      "code_dane": 8001,
+      "lat": 10.9685,
+      "lon": -74.7813,
+      "PGA": 0.1,
+      "Ss": 0.2,
+      "S1": 0.1,
+      "_calibrado": true,
+      "_regiones": {
+        "PGA": 2,
+        "Ss": 2,
+        "S1": 2
+      }
+    },
+    "cartagena": {
+      "nombre": "Cartagena",
+      "departamento": "Bolívar",
+      "code_dane": 13001,
+      "lat": 10.391,
+      "lon": -75.4794,
+      "PGA": 0.1,
+      "Ss": 0.2,
+      "S1": 0.1,
+      "_calibrado": true,
+      "_regiones": {
+        "PGA": 2,
+        "Ss": 2,
+        "S1": 2
+      }
+    },
+    "santa-marta": {
+      "nombre": "Santa Marta",
+      "departamento": "Magdalena",
+      "code_dane": 47001,
+      "lat": 11.2408,
+      "lon": -74.199,
+      "PGA": 0.2,
+      "Ss": 0.4,
+      "S1": 0.2,
+      "_calibrado": true,
+      "_regiones": {
+        "PGA": 4,
+        "Ss": 4,
+        "S1": 4
+      }
+    },
+    "bucaramanga": {
+      "nombre": "Bucaramanga",
+      "departamento": "Santander",
+      "code_dane": 68001,
+      "lat": 7.1193,
+      "lon": -73.1227,
+      "PGA": 0.2,
+      "Ss": 0.5,
+      "S1": 0.25,
+      "_calibrado": true,
+      "_regiones": {
+        "PGA": 4,
+        "Ss": 5,
+        "S1": 5
+      }
+    },
+    "cucuta": {
+      "nombre": "Cúcuta",
+      "departamento": "N. Santander",
+      "code_dane": 54001,
+      "lat": 7.8939,
+      "lon": -72.5078,
+      "PGA": 0.55,
+      "Ss": 1.2,
+      "S1": 0.6,
+      "_calibrado": true,
+      "_regiones": {
+        "PGA": 11,
+        "Ss": 12,
+        "S1": 12
+      }
+    },
+    "ibague": {
+      "nombre": "Ibagué",
+      "departamento": "Tolima",
+      "code_dane": 73001,
+      "lat": 4.4389,
+      "lon": -75.2322,
+      "PGA": 0.25,
+      "Ss": 0.6,
+      "S1": 0.3,
+      "_calibrado": true,
+      "_regiones": {
+        "PGA": 5,
+        "Ss": 6,
+        "S1": 6
+      }
+    },
+    "manizales": {
+      "nombre": "Manizales",
+      "departamento": "Caldas",
+      "code_dane": 17001,
+      "lat": 5.0703,
+      "lon": -75.5138,
+      "PGA": 0.25,
+      "Ss": 0.6,
+      "S1": 0.3,
+      "_calibrado": true,
+      "_regiones": {
+        "PGA": 5,
+        "Ss": 6,
+        "S1": 6
+      }
+    },
+    "pereira": {
+      "nombre": "Pereira",
+      "departamento": "Risaralda",
+      "code_dane": 66001,
+      "lat": 4.8133,
+      "lon": -75.6961,
+      "PGA": 0.25,
+      "Ss": 0.6,
+      "S1": 0.3,
+      "_calibrado": true,
+      "_regiones": {
+        "PGA": 5,
+        "Ss": 6,
+        "S1": 6
+      }
+    },
+    "armenia": {
+      "nombre": "Armenia",
+      "departamento": "Quindío",
+      "code_dane": 63001,
+      "lat": 4.5339,
+      "lon": -75.6811,
+      "PGA": 0.25,
+      "Ss": 0.6,
+      "S1": 0.3,
+      "_calibrado": true,
+      "_regiones": {
+        "PGA": 5,
+        "Ss": 6,
+        "S1": 6
+      }
+    },
+    "popayan": {
+      "nombre": "Popayán",
+      "departamento": "Cauca",
+      "code_dane": 19001,
+      "lat": 2.4448,
+      "lon": -76.6147,
+      "PGA": 0.25,
+      "Ss": 0.6,
+      "S1": 0.3,
+      "_calibrado": true,
+      "_regiones": {
+        "PGA": 5,
+        "Ss": 6,
+        "S1": 6
+      }
+    },
+    "pasto": {
+      "nombre": "Pasto",
+      "departamento": "Nariño",
+      "code_dane": 52001,
+      "lat": 1.2136,
+      "lon": -77.2811,
+      "PGA": 0.3,
+      "Ss": 0.7,
+      "S1": 0.35,
+      "_calibrado": true,
+      "_regiones": {
+        "PGA": 6,
+        "Ss": 7,
+        "S1": 7
+      }
+    },
+    "neiva": {
+      "nombre": "Neiva",
+      "departamento": "Huila",
+      "code_dane": 41001,
+      "lat": 2.9273,
+      "lon": -75.2819,
+      "PGA": 0.35,
+      "Ss": 0.8,
+      "S1": 0.4,
+      "_calibrado": true,
+      "_regiones": {
+        "PGA": 7,
+        "Ss": 8,
+        "S1": 8
+      }
+    },
+    "florencia": {
+      "nombre": "Florencia",
+      "departamento": "Caquetá",
+      "code_dane": 18001,
+      "lat": 1.6144,
+      "lon": -75.6062,
+      "PGA": 0.2,
+      "Ss": 0.5,
+      "S1": 0.25,
+      "_calibrado": true,
+      "_regiones": {
+        "PGA": 4,
+        "Ss": 5,
+        "S1": 5
+      }
+    },
+    "tunja": {
+      "nombre": "Tunja",
+      "departamento": "Boyacá",
+      "code_dane": 15001,
+      "lat": 5.5446,
+      "lon": -73.358,
+      "PGA": 0.25,
+      "Ss": 0.6,
+      "S1": 0.3,
+      "_calibrado": true,
+      "_regiones": {
+        "PGA": 5,
+        "Ss": 6,
+        "S1": 6
+      }
+    },
+    "yopal": {
+      "nombre": "Yopal",
+      "departamento": "Casanare",
+      "code_dane": 85001,
+      "lat": 5.3378,
+      "lon": -72.3959,
+      "PGA": 0.4,
+      "Ss": 0.9,
+      "S1": 0.5,
+      "_calibrado": true,
+      "_regiones": {
+        "PGA": 8,
+        "Ss": 9,
+        "S1": 10
+      }
+    },
+    "villavicencio": {
+      "nombre": "Villavicencio",
+      "departamento": "Meta",
+      "code_dane": 50001,
+      "lat": 4.142,
+      "lon": -73.6266,
+      "PGA": 0.45,
+      "Ss": 1.0,
+      "S1": 0.45,
+      "_calibrado": true,
+      "_regiones": {
+        "PGA": 9,
+        "Ss": 10,
+        "S1": 9
+      }
+    },
+    "quibdo": {
+      "nombre": "Quibdó",
+      "departamento": "Chocó",
+      "code_dane": 27001,
+      "lat": 5.6947,
+      "lon": -76.6583,
+      "PGA": 0.4,
+      "Ss": 0.9,
+      "S1": 0.5,
+      "_calibrado": true,
+      "_regiones": {
+        "PGA": 8,
+        "Ss": 9,
+        "S1": 10
+      }
+    },
+    "mocoa": {
+      "nombre": "Mocoa",
+      "departamento": "Putumayo",
+      "code_dane": 86001,
+      "lat": 1.15,
+      "lon": -76.65,
+      "PGA": 0.4,
+      "Ss": 0.9,
+      "S1": 0.4,
+      "_calibrado": true,
+      "_regiones": {
+        "PGA": 8,
+        "Ss": 9,
+        "S1": 8
+      }
+    },
+    "sincelejo": {
+      "nombre": "Sincelejo",
+      "departamento": "Sucre",
+      "code_dane": 70001,
+      "lat": 9.3047,
+      "lon": -75.3978,
+      "PGA": 0.15,
+      "Ss": 0.3,
+      "S1": 0.15,
+      "_calibrado": true,
+      "_regiones": {
+        "PGA": 3,
+        "Ss": 3,
+        "S1": 3
+      }
+    },
+    "monteria": {
+      "nombre": "Montería",
+      "departamento": "Córdoba",
+      "code_dane": 23001,
+      "lat": 8.7479,
+      "lon": -75.8814,
+      "PGA": 0.15,
+      "Ss": 0.3,
+      "S1": 0.2,
+      "_calibrado": true,
+      "_regiones": {
+        "PGA": 3,
+        "Ss": 3,
+        "S1": 4
+      }
+    },
+    "valledupar": {
+      "nombre": "Valledupar",
+      "departamento": "Cesar",
+      "code_dane": 20001,
+      "lat": 10.4631,
+      "lon": -73.2532,
+      "PGA": 0.1,
+      "Ss": 0.2,
+      "S1": 0.1,
+      "_calibrado": true,
+      "_regiones": {
+        "PGA": 2,
+        "Ss": 2,
+        "S1": 2
+      }
+    },
+    "riohacha": {
+      "nombre": "Riohacha",
+      "departamento": "La Guajira",
+      "code_dane": 44001,
+      "lat": 11.5444,
+      "lon": -72.9072,
+      "PGA": 0.15,
+      "Ss": 0.3,
+      "S1": 0.15,
+      "_calibrado": true,
+      "_regiones": {
+        "PGA": 3,
+        "Ss": 3,
+        "S1": 3
+      }
+    },
+    "arauca": {
+      "nombre": "Arauca",
+      "departamento": "Arauca",
+      "code_dane": 81001,
+      "lat": 7.0902,
+      "lon": -70.7617,
+      "PGA": 0.2,
+      "Ss": 0.4,
+      "S1": 0.2,
+      "_calibrado": true,
+      "_regiones": {
+        "PGA": 4,
+        "Ss": 4,
+        "S1": 4
+      }
+    },
+    "puerto-carreno": {
+      "nombre": "Puerto Carreño",
+      "departamento": "Vichada",
+      "code_dane": 99001,
+      "lat": 6.1894,
+      "lon": -67.489,
+      "PGA": 0.05,
+      "Ss": 0.1,
+      "S1": 0.05,
+      "_calibrado": true,
+      "_regiones": {
+        "PGA": 1,
+        "Ss": 1,
+        "S1": 1
+      }
+    },
+    "puerto-inirida": {
+      "nombre": "Inírida",
+      "departamento": "Guainía",
+      "code_dane": 94001,
+      "lat": 3.8653,
+      "lon": -67.9239,
+      "PGA": 0.05,
+      "Ss": 0.1,
+      "S1": 0.05,
+      "_calibrado": true,
+      "_regiones": {
+        "PGA": 1,
+        "Ss": 1,
+        "S1": 1
+      }
+    },
+    "mitu": {
+      "nombre": "Mitú",
+      "departamento": "Vaupés",
+      "code_dane": 97001,
+      "lat": 1.2538,
+      "lon": -70.234,
+      "PGA": 0.05,
+      "Ss": 0.1,
+      "S1": 0.05,
+      "_calibrado": true,
+      "_regiones": {
+        "PGA": 1,
+        "Ss": 1,
+        "S1": 1
+      }
+    },
+    "leticia": {
+      "nombre": "Leticia",
+      "departamento": "Amazonas",
+      "code_dane": 91001,
+      "lat": -4.215,
+      "lon": -69.9406,
+      "PGA": 0.05,
+      "Ss": 0.1,
+      "S1": 0.05,
+      "_calibrado": true,
+      "_regiones": {
+        "PGA": 1,
+        "Ss": 1,
+        "S1": 1
+      }
+    },
+    "san-jose-guaviare": {
+      "nombre": "San José del Guaviare",
+      "departamento": "Guaviare",
+      "code_dane": 95001,
+      "lat": 2.5731,
+      "lon": -72.6411,
+      "PGA": 0.1,
+      "Ss": 0.2,
+      "S1": 0.1,
+      "_calibrado": true,
+      "_regiones": {
+        "PGA": 2,
+        "Ss": 2,
+        "S1": 2
+      }
+    },
+    "san-andres": {
+      "nombre": "San Andrés",
+      "departamento": "San Andrés",
+      "code_dane": 88001,
+      "lat": 12.5847,
+      "lon": -81.7006,
+      "PGA": 0.05,
+      "Ss": 0.1,
+      "S1": 0.05,
+      "_calibrado": true,
+      "_regiones": {
+        "PGA": 1,
+        "Ss": 1,
+        "S1": 1
+      }
+    }
+  }
+}

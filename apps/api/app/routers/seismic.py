@@ -1,4 +1,4 @@
-"""Endpoints del modulo de espectros sismicos NSR-10."""
+"""Endpoints del modulo de espectros sismicos NSR-10 y CCP-14."""
 
 from fastapi import APIRouter, HTTPException, Query
 from pydantic import BaseModel, Field
@@ -6,6 +6,23 @@ from pydantic import BaseModel, Field
 from engine.seismic import buscar_municipios, compute_spectrum, compute_spectrum_from_params, get_microzonificacion, zona_sismica
 from engine.seismic.nsr10_data import MICROZONIFICACION, MUNICIPIOS, SOIL_TYPES
 from engine.seismic.spectrum import USE_GROUP_I, USE_GROUP_LABEL
+
+# CCP-14 (puentes)
+from engine.seismic.ccp14_data import (
+    MUNICIPIOS as CCP14_MUNICIPIOS,
+    SOIL_TYPES as CCP14_SOIL_TYPES,
+    OPERATIONAL_CATEGORIES as CCP14_OPERATIONAL_CATEGORIES,
+    R_SUBSTRUCTURE_TABLE as CCP14_R_SUB_TABLE,
+    R_SUBSTRUCTURE_LABELS as CCP14_R_SUB_LABELS,
+    R_CONNECTION_TABLE as CCP14_R_CONN_TABLE,
+    ZONA_DESCRIPCION as CCP14_ZONA_DESC,
+    seismic_performance_zone as ccp14_seismic_performance_zone,
+    buscar_municipios as ccp14_buscar_municipios,
+)
+from engine.seismic.ccp14_spectrum import (
+    compute_spectrum as ccp14_compute_spectrum,
+    compute_spectrum_from_params as ccp14_compute_spectrum_from_params,
+)
 
 router = APIRouter(prefix="/api/v1/seismic", tags=["seismic"])
 
@@ -278,4 +295,226 @@ def calcular_espectro_microzonificacion(body: EspectroMicrozonificacionRequest) 
         "zona_nombre": zona["nombre"],
         "params": result["params"],
         "puntos": result["puntos"],
+    }
+
+
+# ===========================================================================
+# CCP-14 (Codigo Colombiano de Puentes) — Seccion 3.10
+# Prefijo: /api/v1/seismic/ccp14/...
+# ===========================================================================
+
+class CCP14MunicipioOut(BaseModel):
+    id: str
+    nombre: str
+    departamento: str
+    PGA: float
+    Ss:  float
+    S1:  float
+    lat: float | None = None
+    lon: float | None = None
+    code_dane: int | None = None
+
+
+class CCP14SoilTypeOut(BaseModel):
+    id: str
+    nombre: str
+    descripcion: str
+
+
+class CCP14OperationalCategoryOut(BaseModel):
+    id: str
+    descripcion: str
+
+
+class CCP14RSubstructureRowOut(BaseModel):
+    id: str
+    nombre: str
+    critico:  float
+    esencial: float
+    otro:     float
+
+
+class CCP14RFactorsOut(BaseModel):
+    subestructuras: list[CCP14RSubstructureRowOut]
+    conexiones:     dict[str, float]
+
+
+class CCP14EspectroRequest(BaseModel):
+    municipio_id: str = Field(..., description="ID del municipio (ej: 'bogota')")
+    soil_type:    str = Field(..., description="Perfil de suelo: A, B, C, D, E")
+    T_max:        float = Field(default=4.0, ge=1.0, le=10.0)
+    operational_category: str = Field(default="otro", description="critico, esencial, otro")
+
+
+class CCP14EspectroFromParamsRequest(BaseModel):
+    """Para microzonificaciones particulares (Art. 3.10.2.2)."""
+    model_config = {"populate_by_name": True}
+
+    As_:  float = Field(..., alias="As", description="As = Fpga·PGA")
+    SDs:  float = Field(..., description="SDs = Fa·Ss")
+    SD1:  float = Field(..., description="SD1 = Fv·S1")
+    T_max: float = Field(default=4.0, ge=1.0, le=10.0)
+    operational_category: str = Field(default="otro")
+
+
+class CCP14PuntoEspectro(BaseModel):
+    T:  float
+    Sa: float
+    Sd: float
+    Sv: float
+
+
+class CCP14ParamsOut(BaseModel):
+    As: float
+    SDs: float
+    SD1: float
+    Ts:  float
+    T0:  float
+    Fpga: float | None = None
+    Fa:   float | None = None
+    Fv:   float | None = None
+    PGA:  float | None = None
+    Ss:   float | None = None
+    S1:   float | None = None
+    zona_desempeno:       int
+    zona_desempeno_label: str
+    operational_category: str
+    soil_type: str | None = None
+    periodo_retorno_anos: int | None = None
+    amortiguamiento:      float | None = None
+
+
+class CCP14EspectroOut(BaseModel):
+    municipio: CCP14MunicipioOut | None = None
+    params:    CCP14ParamsOut
+    puntos:    list[CCP14PuntoEspectro]
+
+
+class CCP14MunicipiosStats(BaseModel):
+    total: int
+    con_coordenadas: int
+    por_zona_desempeno: dict[int, int]
+    por_departamento:   dict[str, int]
+
+
+# ---------------- endpoints ----------------
+
+@router.get("/ccp14/municipios", response_model=list[CCP14MunicipioOut])
+def ccp14_search_municipios(
+    q: str = Query(default="", description="Texto de busqueda"),
+    limit: int = Query(default=20, ge=1, le=100),
+) -> list[dict]:
+    if not q.strip():
+        return []
+    # ccp14_buscar_municipios devuelve {"key": ..., ...}; renombra a "id".
+    return [{"id": r.pop("key"), **r} for r in ccp14_buscar_municipios(q, limit=limit)]
+
+
+@router.get("/ccp14/municipios/all", response_model=list[CCP14MunicipioOut])
+def ccp14_all_municipios() -> list[dict]:
+    return [{"id": mid, **data} for mid, data in CCP14_MUNICIPIOS.items()]
+
+
+@router.get("/ccp14/municipios/stats", response_model=CCP14MunicipiosStats)
+def ccp14_municipios_stats() -> dict:
+    por_zona: dict[int, int] = {}
+    por_dep: dict[str, int]  = {}
+    con_coords = 0
+    for data in CCP14_MUNICIPIOS.values():
+        # zona de desempeno aproximada con suelo B (referencia) para estadistica
+        SD1 = 1.0 * data["S1"]  # Fv=1.0 en B
+        z = ccp14_seismic_performance_zone(SD1)
+        por_zona[z] = por_zona.get(z, 0) + 1
+        dep = data.get("departamento") or "N/D"
+        por_dep[dep] = por_dep.get(dep, 0) + 1
+        if data.get("lat") is not None and data.get("lon") is not None:
+            con_coords += 1
+    return {
+        "total": len(CCP14_MUNICIPIOS),
+        "con_coordenadas": con_coords,
+        "por_zona_desempeno": por_zona,
+        "por_departamento": dict(sorted(por_dep.items(), key=lambda t: -t[1])),
+    }
+
+
+@router.get("/ccp14/soil-types", response_model=list[CCP14SoilTypeOut])
+def ccp14_get_soil_types() -> list[dict]:
+    return [
+        {"id": k, "nombre": v["nombre"], "descripcion": v["descripcion"]}
+        for k, v in CCP14_SOIL_TYPES.items()
+    ]
+
+
+@router.get("/ccp14/operational-categories", response_model=list[CCP14OperationalCategoryOut])
+def ccp14_get_operational_categories() -> list[dict]:
+    return [
+        {"id": k, "descripcion": v}
+        for k, v in CCP14_OPERATIONAL_CATEGORIES.items()
+    ]
+
+
+@router.get("/ccp14/r-factors", response_model=CCP14RFactorsOut)
+def ccp14_get_r_factors() -> dict:
+    """Tablas 3.10.7.1-1 (subestructuras) y 3.10.7.1-2 (conexiones)."""
+    subs = [
+        {
+            "id": key,
+            "nombre":   CCP14_R_SUB_LABELS[key],
+            "critico":  row["critico"],
+            "esencial": row["esencial"],
+            "otro":     row["otro"],
+        }
+        for key, row in CCP14_R_SUB_TABLE.items()
+    ]
+    return {"subestructuras": subs, "conexiones": CCP14_R_CONN_TABLE}
+
+
+def _ccp14_params_full(raw: dict) -> dict:
+    """Agrega la etiqueta de zona de desempeno al dict de params."""
+    zona = raw.get("zona_desempeno", 1)
+    return {**raw, "zona_desempeno_label": CCP14_ZONA_DESC.get(zona, "")}
+
+
+@router.post("/ccp14/espectro", response_model=CCP14EspectroOut)
+def ccp14_calcular_espectro(body: CCP14EspectroRequest) -> dict:
+    mun = CCP14_MUNICIPIOS.get(body.municipio_id)
+    if mun is None:
+        raise HTTPException(
+            status_code=404,
+            detail=f"Municipio CCP-14 '{body.municipio_id}' no encontrado. "
+                   f"Nota: el seed inicial cubre 32 ciudades principales; los 1117 municipios "
+                   f"se incorporan en la fase de georreferenciacion completa.",
+        )
+    try:
+        result = ccp14_compute_spectrum(
+            PGA=mun["PGA"], Ss=mun["Ss"], S1=mun["S1"],
+            soil_type=body.soil_type,
+            T_max=body.T_max,
+            operational_category=body.operational_category,
+        )
+    except ValueError as exc:
+        raise HTTPException(status_code=422, detail=str(exc)) from exc
+
+    return {
+        "municipio": {"id": body.municipio_id, **mun},
+        "params":    _ccp14_params_full(result["params"]),
+        "puntos":    result["puntos"],
+    }
+
+
+@router.post("/ccp14/espectro/from-params", response_model=CCP14EspectroOut)
+def ccp14_calcular_espectro_from_params(body: CCP14EspectroFromParamsRequest) -> dict:
+    """Espectro CCP-14 directo desde (As, SDs, SD1) — para microzonificacion particular."""
+    try:
+        result = ccp14_compute_spectrum_from_params(
+            As=body.As_, SDs=body.SDs, SD1=body.SD1,
+            T_max=body.T_max,
+            operational_category=body.operational_category,
+        )
+    except ValueError as exc:
+        raise HTTPException(status_code=422, detail=str(exc)) from exc
+    return {
+        "municipio": None,
+        "params":    _ccp14_params_full(result["params"]),
+        "puntos":    result["puntos"],
     }

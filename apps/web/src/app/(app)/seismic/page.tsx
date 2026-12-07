@@ -1,6 +1,7 @@
 "use client";
 
 import dynamic from "next/dynamic";
+import Link from "next/link";
 import { useCallback, useEffect, useMemo, useRef, useState } from "react";
 import { AppHeader } from "@/components/app-header";
 import { SpectrumChart, interpolateSpectrum } from "@/components/seismic/SpectrumChart";
@@ -355,7 +356,20 @@ export default function SeismicPage() {
         }
       />
 
-      <main className="mx-auto grid w-full max-w-7xl flex-1 grid-cols-1 gap-6 px-6 py-8 lg:grid-cols-[360px_1fr]">
+      {/* Banner cross-link a CCP-14 */}
+      <div className="mx-auto w-full max-w-7xl px-6 pt-4">
+        <Link
+          href="/seismic/ccp14"
+          className="group flex items-center gap-2 rounded-md border border-border bg-surface-2/60 px-3 py-2 text-xs text-text-muted transition-colors hover:border-accent/50 hover:text-text"
+        >
+          <span className="font-mono text-[10px] uppercase tracking-wider text-text-muted/80">
+            ¿Puentes?
+          </span>
+          <span>Ir a espectros CCP-14 (Código de Puentes — periodo retorno 1000 años) →</span>
+        </Link>
+      </div>
+
+      <main className="mx-auto grid w-full max-w-7xl flex-1 grid-cols-1 gap-6 px-6 py-6 lg:grid-cols-[360px_1fr]">
         {/* ── Panel izquierdo ── */}
         <div className="flex flex-col gap-5">
           {/* Búsqueda */}

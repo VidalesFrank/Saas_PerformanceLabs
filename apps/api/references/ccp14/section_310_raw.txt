@@ -1,0 +1,2632 @@
+
+=== PDF PAGE 48 ===
+                                                      SECCIÓN 3  
+ 3-44 
+ 
+medio de su luz. Tales amortiguadores aerodinámicos de 
+pletinas deberían estar a una distancia de cerca de 1/3 del 
+diámetro del tubo por encima o por debajo del tubo para 
+permitir el paso libre del viento. La anchura de las pletinas 
+puede ser el diámetro del tubo. 
+ 
+El galope es una oscilación de gran amplitud asociada con 
+cables cargados de hielo o con elementos largos y flexibles 
+que 
+tienen 
+secciones 
+transversales 
+aerodinámicamente 
+asimétricas. Los tirante con secciones circulares, no galoparán 
+a menos que sus circunferencias estén deformadas por hielo, 
+agua, o acumulación de desechos. 
+ 
+Los tableros flexibles, como los de grandes luces o algunos 
+puentes peatonales, pueden ser susceptibles de flameo 
+inducido por el viento, oscilación excitada por el viento con 
+amplitudes destructivas, o, en algunas ocasiones, divergencia, 
+una torsión irreversible bajo vientos fuertes. Existen métodos 
+de análisis, incluyendo estudios en túnel de viento que llevan 
+a ajustes en la forma del tablero, que están disponibles para 
+prevención de flameo y divergencia. 
+ 
+3.8.3.3 — Control de Respuestas Dinámicas — Los 
+puentes y sus componentes estructurales, incluyendo 
+cables, deben diseñarse para estar libres de daño por 
+fatiga debido a oscilaciones inducidas por vórtices o 
+galope. Los puentes deben diseñarse para estar libres de 
+divergencia y flameo catastrófico para vientos de hasta 
+1.2 veces la velocidad de diseño aplicable a la altura del 
+tablero del puente. 
+ 
+C3.8.3.3 — Los cables en puentes de vigas atirantados han 
+sido estabilizados exitosamente contra respuesta dinámica 
+excesiva conectándoles amortiguadores de vehículos en el 
+nivel del tablero o arriostrando múltiples tirantes. 
+ 
+3.8.3.4 — Ensayos en Túnel de Viento — Pueden 
+usarse ensayos representativos en túnel de viento para 
+satisfacer los requisitos de los Artículos 3.8.3.2 y 3.8.3.3. 
+ 
+C3.8.3.4 — Los ensayos en túnel de viento de puentes y 
+otras estructuras de la Ingeniería Civil representan una 
+tecnología altamente avanzada, que puede usarse para estudiar 
+la características de la respuesta al viento de un modelo 
+estructural o para verificar los resultados del análisis (Simiu, 
+1976). 
+ 
+3.9 — CARGAS DE HIELO: IC 
+ 
+Se omite el presente artículo en vista que las fuerzas y 
+cargas expresadas aquí, por el clima y temperatura del 
+territorio nacional no tienen incidencia.  
+ 
+ 
+ 
+ 
+ 
+ 
+3.10 — EFECTOS SÍSMICOS: EQ 
+ 
+ 
+3.10.1 — Generalidades — Los puentes deben diseñarse 
+para que tengan una baja probabilidad de colapso pero se 
+admite que puedan sufrir daño significativo e interrupción 
+del servicio cuando se sometan a movimientos sísmicos 
+del terreno que tengan el siete por ciento (7%) de 
+probabilidad de ser excedidos en 75 años, equivalente 
+aproximadamente a mil años de período de retorno 
+promedio y puede requerirse un reemplazo parcial o total 
+del puente. Pueden usarse mayores niveles de amenaza 
+sísmica si así lo requiere la entidad contratante del diseño 
+y construcción del puente, o a quien revierta el puente 
+cuando hace parte de un sistema de concesión. 
+ 
+Las fuerzas sísmicas son los efectos causados por los 
+movimientos sísmicos de diseño expresados como 
+C3.10.1 — Las fuerzas y los movimientos sísmicos de diseño 
+especificados en este Código se basan en una baja 
+probabilidad de ser excedidos durante la vida útil esperada del 
+puente. Los puentes que se diseñan y detallan de acuerdo con 
+este Código pueden sufrir daño, pero deben tener una baja 
+probabilidad de colapso debido a vibración del suelo 
+producida por sismos. 
+ 
+Los 
+principios 
+usados 
+para 
+el 
+desarrollo 
+de 
+estas 
+especificaciones son: 
+ 
+• 
+Debe resistirse los sismos pequeños a moderados dentro 
+del rango elástico de respuesta de los componentes 
+estructurales sin daño significativo; 
+• 
+Deben usarse intensidades de los movimientos del terreno 
+
+=== PDF PAGE 49 ===
+ 
+SECCIÓN 3 
+3-45 
+ 
+fuerzas horizontales y calculadas como se prescribe en 
+4.7.4 con base en el coeficiente de respuesta elástica, 
+m
+C , especificado en 3.10.4 y la masa equivalente de la 
+superestructura, y dividido por el factor de modificación de 
+respuesta, R , especificado en 3.10.7.1. 
+ 
+Los requisitos presentados aquí son aplicables a puentes 
+de construcción convencional. Cuando se trate de 
+puentes de construcción no convencional, la entidad 
+contratante del diseño debe especificar las disposiciones 
+apropiadas especiales que modifiquen y amplíen los 
+presentes requisitos en los casos de construcción no 
+convencional. A menos que el Propietario especifique otra 
+cosa, no es necesario aplicar estas disposiciones a 
+estructuras completamente enterradas. 
+ 
+No es necesario considerar los efectos sísmicos para 
+alcantarillas en cajón (box culverts) y estructuras 
+enterradas, excepto donde crucen fallas activas. 
+ 
+Debe considerarse el potencial de licuación del suelo y de 
+estabilidad de taludes ante acciones sísmicas. 
+ 
+y fuerzas sísmicas realistas en los procedimientos de 
+diseño; y 
+• 
+La exposición a vibraciones causadas por sismos fuertes 
+no debe causar colapso parcial ni total del puente. 
+ 
+Donde sea posible, el daño que ocurra debe ser detectable 
+rápidamente y accesible para inspección y reparación. 
+Las entidades que contraten el diseño y construcción de 
+puentes pueden exigir niveles más altos de desempeño para 
+puentes especiales. 
+ 
+Las cargas sísmicas están dadas por el producto del 
+coeficiente elástico de respuesta sísmica, 
+m
+C
+, y la masa 
+equivalente de la superestructura. La masa equivalente es 
+función de la masa y configuración reales del puente y está 
+automáticamente incluida en ambos métodos de análisis 
+especificados en 4.7.4 de un solo modo y de múltiples modos. 
+Las disposiciones de diseño y detallado para puentes con el 
+fin de minimizar su susceptibilidad ante daño por sismo están 
+contenidas en las Secciones 3, 4, 5, 6, 7, 10, y 11. En el 
+Apéndice A3 se presenta un diagrama de flujo que resume 
+este Código. 
+ 
+Los 
+puentes 
+convencionales 
+incluyen 
+aquellos 
+con 
+superestructuras de losa maciza, viga-cajón o cerchas, y 
+subestructuras de pilares de una sola o múltiples columnas, de 
+pilares tipo muro, o de pórticos. Adicionalmente, los puentes 
+convencionales se cimentan sobre zapatas superficiales o 
+profundas, o sobre pilotes. 
+ 
+Las subestructuras para puentes convencionales también se 
+listan en la Tabla 3.10.7.1-l. Los puentes no convencionales 
+incluyen puentes con superestructuras atirantadas o colgantes, 
+puentes con subestructuras de torres en celosía o de pilares 
+huecos, y puentes en arco. 
+ 
+Este Código está basado en el efecto de las fuerzas (en 
+contraposición a los desplazamientos) puesto que el puente se 
+diseña para que tenga resistencia adecuada (capacidad) contra 
+las fuerzas sísmicas (demandas). 
+ 
+En años recientes, ha habido una tendencia a alejarse de los 
+procedimientos 
+basados 
+en 
+fuerzas 
+en 
+favor 
+de 
+procedimientos basados en desplazamientos, en los cuales el 
+puente se diseña para que tenga adecuada capacidad de 
+desplazamiento para acomodar las demandas sísmicas. Se 
+cree que los procedimientos basados en desplazamientos 
+identifican con mayor confianza los estados límite que el daño 
+que lleva al colapso, y que en algunos casos producen diseños 
+más eficientes contra el colapso. Se recomienda que se 
+verifique la capacidad de desplazamiento, usando un 
+procedimiento basado en desplazamientos, del puente 
+diseñado de acuerdo con este Código, particularmente 
+aquellos puentes ubicados en zonas de amenaza sísmica alta. 
+Las Guide Specifications for LRFD Seismic Design 
+(AASHTO, 2009), están basadas en desplazamiento. 
+ 
+3.10.2 — Amenaza Sísmica — La amenaza sísmica en el 
+sitio del puente debe describirse por medio del espectro 
+de aceleraciones para el sitio y los factores de sitio 
+correspondientes al tipo de perfil de suelo en el sitio. 
+ 
+El espectro de aceleraciones debe determinarse usando 
+el Procedimiento General especificado en 3.10.2.1 o el 
+ 
+
+=== PDF PAGE 50 ===
+                                                      SECCIÓN 3  
+ 3-46 
+ 
+Procedimiento Particular de Sitio especificado en 3.10.2.2. 
+ 
+Debe usarse el Procedimiento Particular de Sitio si existe 
+cualquiera de las condiciones siguientes: 
+ 
+• 
+El sitio está ubicado más cerca de una distancia de 10 
+km de una falla activa, 
+• 
+El sitio se clasifica como Perfil de Sitio Tipo F (Véase 
+3.10.3.1), 
+• 
+Se esperan sismos de larga duración en la región, 
+• 
+La 
+importancia 
+del 
+puente 
+es 
+tal 
+que 
+debe 
+considerarse una probabilidad de excedencia más 
+baja para el sismo de diseño (y por ende un periodo 
+de retorno promedio más largo). 
+ 
+Si se usan acelerogramas para caracterizar los efectos 
+del sismo de diseño para el sitio, éstos deben 
+determinarse de acuerdo con 4.7.4.3.4b. 
+ 
+3.10.2.1 — Procedimiento General — El Procedimiento 
+General debe usar el coeficiente de Aceleración Pico del 
+Terreno 
+
+PGA y los coeficientes de periodo corto y 
+periodo largo (
+S
+S y 
+1S respectivamente) para calcular el 
+espectro 
+como 
+se 
+especifica 
+en 
+3.10.4. 
+Debe 
+determinarse los valores de PGA, 
+S
+S y 
+1S de las Figuras 
+3.10.2.1-1 a 3.10.2.1-3 según corresponda, o de los 
+valores, o mapas, especiales aprobados por la entidad 
+contratante del diseño y construcción. 
+ 
+Debe usarse interpolación lineal para sitios ubicados entre 
+líneas de contorno o entre una línea de contorno y un 
+valor mínimo local o un valor máximo local. 
+ 
+Los efectos locales deben incluirse dentro de la 
+descripción del sismo de diseño según el tipo de perfil de 
+suelo como se especifica en 3.10.3. 
+ 
+C3.10.2.1 — Los valores para los coeficientes PGA, 
+S
+S y 
+1S se expresan en milésimos de g en las Figuras 3.10.2.1-1 a 
+3.10.2.1-3. Los valores numéricos se obtienen dividiendo los 
+valores por 1000. Los máximos y mínimos locales se dan en 
+el contorno más alto y el más bajo para una región en 
+particular. 
+ 
+Los coeficientes citados se basan en un modelo de riego 
+uniforme de la amenaza sísmica. La probabilidad de que un 
+coeficiente no sea excedido en una ubicación específica 
+durante un periodo de 75 años se estima en cerca del 93 por 
+ciento, es decir, siete por ciento de probabilidad de 
+excedencia. El uso de un periodo de 75 años para caracterizar 
+esta probabilidad es una conveniencia arbitraria y no implica 
+que se piense que todos los puentes tienen una vida útil de 75 
+años. 
+ 
+Puede demostrarse que un evento con dicha probabilidad de 
+excedencia tiene un periodo de retorno promedio de cerca de 
+1.000 años y se llama el sismo de diseño. Sismos mayores que 
+los descritos por el conjunto de coeficientes citados más arriba 
+tendrían una probabilidad de ocurrencia finita a través del 
+territorio de Colombia. 
+ 
+Los valores para el coeficiente del terreno 
+
+PGA y los 
+coeficientes espectrales (
+S
+S y 
+1S ) estarán disponibles en un 
+CD y herramientas colocadas en la web. 
+ 
+ 
+ 
+
+=== PDF PAGE 51 ===
+ 
+SECCIÓN 3 
+3-47 
+ 
+ 
+ 
+ 
+Figura 3.10.2.1-1 — Aceleración Pico Horizontal del Terreno 
+
+PGA con 7% de probabilidad de excedencia en 
+75 años (aproximadamente 1000 años de período promedio de retorno) expresada en la aceleración de la 
+gravedad ( g ). 
+ 
+
+=== PDF PAGE 52 ===
+                                                      SECCIÓN 3  
+ 3-48 
+ 
+ 
+ 
+Figura 3.10.2.1-2 — Coeficiente de Aceleración Espectral Horizontal para un período de vibración de 0.2 
+segundos (
+S
+S ) para 5% del amortiguamiento crítico y con 7% de probabilidad de excedencia en 75 años 
+(aproximadamente 1000 años de período promedio de retorno) expresada en la aceleración de la gravedad ( g ).  
+ 
+ 
+
+=== PDF PAGE 53 ===
+ 
+SECCIÓN 3 
+3-49 
+ 
+ 
+ 
+ 
+ 
+Figura 3.10.2.1-3 — Coeficiente de Aceleración Espectral Horizontal para un período de vibración de 1.0 
+segundos (
+1S ) para 5% del amortiguamiento crítico y con 7% de probabilidad de excedencia en 75 años 
+(aproximadamente 1000 años de período promedio de retorno) expresada en la aceleración de la gravedad ( g ).  
+ 
+
+=== PDF PAGE 54 ===
+                                                      SECCIÓN 3  
+ 3-50 
+ 
+3.10.2.2 — Procedimiento Particular de Sitio — Debe 
+realizarse un procedimiento particular de sitio para 
+determinar espectros de diseño de los movimientos 
+sísmicos del terreno cuando lo requiera 3.10.2 y pueden 
+realizarse para cualquier sitio. El objetivo del análisis 
+probabilístico de los movimiento del terreno en un sitio 
+específico debe ser generar un espectro de aceleraciones 
+de amenaza uniforme considerando un siete por ciento 
+(7%) de probabilidad de excedencia en 75 años para 
+valores espectrales de todo el intervalo de periodos de 
+interés. Este análisis debe involucrar el establecimiento 
+de: 
+ 
+ 
+Las fuentes sismogénicas que contribuyan a la 
+amenaza sísmica en el sitio; 
+ 
+Un límite superior de la magnitud del sismo máximo 
+generado por la fuente sismogénica; 
+ 
+Ecuaciones de atenuación que describan la media de 
+los valores espectrales de aceleraciones y sus 
+desviaciones estándar correspondientes; 
+ 
+Una relación de recurrencia de magnitud para cada 
+fuente sismogénica; y 
+ 
+Una relación de longitud de ruptura con respecto a la 
+magnitud para cada falla geológica contribuyente. 
+ 
+Deben tenerse en cuenta las incertidumbres en la 
+modelación de las fuentes sismogénicas y en los valores 
+de los diferentes parámetros. Se requiere documentar 
+detalladamente el análisis de los movimientos del terreno 
+y este análisis debe ser revisado y aprobado por un grupo 
+de expertos designado por la entidad contratante. 
+ 
+Donde se requiera un análisis para determinar los efectos 
+de la respuesta dinámica del suelo en el sitio según 
+3.10.3.1 para Perfiles de Sitio Tipo F, se debe determinar 
+la influencia de las condiciones locales del sitio con base 
+en investigaciones geotécnicas del sitio en particular y 
+uno o varios análisis de la respuesta dinámica del suelo 
+en el sitio. 
+ 
+Para sitios ubicados no más de 10 km de una zona activa 
+sísmicamente o de una falla local superficial, como se 
+describe en los mapas de neotectónica del Servicio 
+Geológico Colombiano u otras fuentes nacionales o 
+internacionales de reconocida calidad, deben realizarse 
+estudios de respuesta de campo cercano de los 
+movimientos sísmicos del terreno para determinar si estos 
+efectos 
+de 
+campo 
+cercano 
+pueden 
+influir 
+significativamente en la respuesta sísmica del puente. 
+ 
+Puede utilizarse un espectro obtenido deterministamente 
+en regiones donde existan fallas geológicas activas 
+conocidas, siempre y cuando el espectro obtenido 
+determinísticamente no sea menor a dos tercios del 
+espectro probabilístico obtenido para la región geográfica 
+utilizando los mapas de las Figuras 3.10.2.1-1 a 3.10.2.1-
+3 en el intervalo de períodos de vibración del espectro 
+entre 0.5 rT y 2.0 rT , donde 
+rT es el periodo fundamental 
+del puente. Donde sea apropiado el uso de un espectro 
+determinístico, el espectro debe cumplir con una de las 
+dos alternativas siguientes: 
+ 
+ 
+la envolvente de las medias de los espectros 
+C3.10.2.2 
+— 
+La 
+intención 
+de 
+realizar 
+un 
+estudio 
+probabilístico del movimiento del terreno en un sitio 
+específico es el de desarrollar movimientos del terreno que 
+sean más precisos para las condiciones sísmicas y de sitio 
+locales del que puede determinarse de mapas nacionales de 
+movimientos del terreno y el procedimiento de 3.10.2.l. 
+Consecuentemente, tales estudios deberían ser exhaustivos y 
+debían incorporar interpretaciones científicas actuales a escala 
+regional. Como típicamente hay alternativas científicamente 
+creíbles para los modelos y los valores de los parámetros 
+usados para caracterizar fuentes sismogénicas y atenuaciones 
+de los movimientos del terreno, es importante incorporar 
+formalmente estas incertidumbres en un análisis probabilístico 
+del sitio específico. Ejemplos de estas incertidumbres 
+incluyen la ubicación de la fuente sismogénica, la extensión y 
+geometría; la magnitud sísmica máxima; la tasa de recurrencia 
+sísmica; y la relación de atenuación del movimiento del 
+terreno. 
+ 
+Los efectos de cercanía a la falla sobre los espectros de 
+respuesta horizontal incluyen: 
+ 
+ 
+ 
+Mayores movimientos del terreno debido a la proximidad 
+a la falla activa; 
+ 
+Efectos 
+de 
+direccionalidad 
+que 
+incrementan 
+los 
+movimientos del terreno para periodos mayores de 0.5s 
+si la ruptura de la falla se propaga hacia el sitio; y 
+ 
+Efectos 
+de 
+direccionalidad 
+que 
+incrementan 
+los 
+movimientos del terreno para periodos mayores de 0.5s 
+en la dirección perpendicular al buzamiento de la falla. 
+ 
+Si la falla activa se incluye y se modela apropiadamente en el 
+desarrollo de mapas nacionales de movimientos del terreno, 
+entonces el primer efecto citado está ya incluido en los mapas 
+nacionales de movimientos del terreno. Los efectos segundo y 
+tercero no se incluyen en los mapas nacionales. Estos efectos 
+son significantes sólo para periodos mayores de 0.5s y serían 
+normalmente evaluados sólo para puentes esenciales o críticos 
+que tengan periodos naturales de vibración mayores que 0.5 s. 
+Más discusión sobre los efectos segundo y tercero en 
+Somerville (1997) y Somerville y otros. (1997). 
+ 
+La componente perpendicular a la falla de movimiento de 
+campo cercano (D < 10 km) puede contener pulsos de 
+velocidad de duración relativamente larga que pueden causar 
+repuesta estructural severa no lineal, solamente predecible por 
+medio de análisis temporales no lineales. Para estos casos las 
+componentes registradas de movimiento horizontal de campo 
+cercano necesitan transformarse en componentes principales 
+antes de modificarlos para ser compatibles con el espectro de 
+respuesta. 
+ 
+La relación entre el movimiento horizontal y vertical del 
+terreno aumenta para movimientos de periodo corto en el 
+entorno cercano a la falla. 
+ 
+
+=== PDF PAGE 55 ===
+ 
+SECCIÓN 3 
+3-51 
+ 
+calculados para sismos característicos de magnitud 
+máxima en las fallas activas conocidas; o 
+ 
+si al calcular espectros determinísticos para cada falla 
+se encuentra que ningún espectro en particular 
+controla claramente la respuesta, deben usarse todos 
+los espectros en análisis independientes para 
+determinar así la respuesta máxima de los parámetros 
+de interés del puente. 
+ 
+Donde los espectros de diseño se determinen por medio 
+de un estudio particular del sitio, los espectros no deben 
+ser menores que dos tercios de los espectros de diseño 
+determinados usando el procedimiento general de 
+3.10.2.1 en el intervalo de períodos de vibración del 
+espectro entre 0.5 rT y 2.0 rT , donde 
+rT es el periodo 
+fundamental del puente. 
+ 
+3.10.3 — Efectos de Sitio — Cuando se utilice el 
+Procedimiento General de 3.10.2.1 se deben usarse los 
+tipos de perfil de suelo y los factores de sitio especificados 
+aquí para caracterizar la amenaza sísmica especificada 
+en 3.10.4. 
+ 
+C3.10.3 — El desempeño del puente durante un sismo está 
+fuertemente relacionado con las condiciones del suelo en el 
+sitio. Los suelos pueden amplificar los movimientos del 
+terreno en la roca subyacente, a veces con factores de dos o 
+más. El alcance de esta amplificación depende de los tipos de 
+perfil del suelo en el sitio y de la intensidad de la vibración en 
+la roca. Los sitios se clasifican por tipo y perfil con el fin de 
+definir la amenaza sísmica total, que se cuantifica como el 
+producto entre la amplificación del suelo y la intensidad de la 
+vibración en la roca. 
+ 
+3.10.3.1 — Definición de los Tipos de Perfil de Suelo 
+— El tipo de perfil de suelo sitio debe clasificarse como A 
+a F de acuerdo con la definición de los tipos de perfil de 
+suelo de la Tabla 3.10.3.1-1. Los tipos de perfil de suelo 
+deben clasificarse de acuerdo con la rigidez del suelo 
+determinada por medio de mediciones de la velocidad de 
+onda de cortante en el suelo medida en los 30 m 
+superiores del perfil. También puede utilizarse el número 
+de golpes determinado por medio del Ensayo de 
+Penetración Estándar (SPT), y por medio de las 
+resistencias al corte no drenado de muestras de suelo 
+obtenidas de las perforaciones, para clasificar los tipos de 
+perfil de suelo como se indica en la Tabla 3.10.3.1-1. 
+ 
+C3.10.3.1 — En la Tabla C.3.10.3.1-1 se muestran los pasos 
+que puede seguirse para clasificar el sitio. 
+ 
+ 
+Tabla 3.10.3.1-1 — Definición de los Tipos de Perfil de Suelo 
+ 
+Tipo de 
+Perfil de 
+Suelo 
+Características del perfil 
+A 
+Roca competente con velocidad medida de onda de cortante, 
+1500
+sv 
+ m/s. 
+B 
+Perfil de roca de rigidez media con 
+sv en el intervalo 1500 m/s 
+760
+sv
+
+
+ m/s. 
+C 
+Perfiles de suelo muy densos o roca blanda con velocidad medida de onda de cortante, 
+sv en el intervalo 760 m/s 
+360
+sv
+
+
+ m/s, o  
+perfiles que cumplan con cualquiera de los dos criterios siguientes: 
+50
+N 
+ golpes/píe, o 
+100
+us 
+ kPa (  1 kgf/cm2). 
+D 
+Perfiles de suelos rígidos con velocidad medida de onda de cortante 
+sv en el intervalo 
+360 m/s 
+180
+sv
+
+
+ m/s, o  
+perfiles que cumplan con cualquiera de los dos criterios siguientes: N en el intervalo 50 
+golpes/píe 
+15
+N
+
+
+ golpes/píe, o 
+us en el intervalo 100 kPa (  1 kgf/cm2) 
+50
+us
+
+
+ kPa 
+(
+0.5
+
+ kgf/cm2). 
+E 
+Perfil de suelo con velocidad medida de onda de cortante, 
+180
+sv 
+ m/s, o  
+
+=== PDF PAGE 56 ===
+                                                      SECCIÓN 3  
+ 3-52 
+ 
+perfiles que cumplan con cualquiera de los dos criterios siguientes: 
+15
+N 
+ golpes/píe, o 
+50
+us 
+ kPa (
+0.5
+
+ kgf/cm2), o  
+cualquier perfil con 
+3
+H 
+ m de arcilla blanda, definida como un suelo con 
+20
+IP 
+, 
+40%
+w 
+ y 
+25
+us 
+ kPa (
+0.25
+
+ kgf/cm2) (véase la Nota al final de la Tabla). 
+F 
+Suelos que requieren evaluación particular de sitio, tales como:  
+• Suelos susceptibles a la falla o colapso causado por la excitación sísmica, tales 
+como: suelos licuables, arcillas sensitivas, suelos dispersivos o débilmente 
+cementados, etc. 
+• 
+Turbas o arcillas altamente orgánicas (
+3
+H 
+ m de turba o arcillas altamente 
+orgánicas donde H  espesor del suelo) 
+• 
+Arcillas de alta plasticidad (
+7.5
+H 
+ m con 
+75
+IP 
+) 
+• 
+Estratos de arcillas con rigidez de media a blanda de gran espesor (
+36
+H 
+ m) 
+Nota: Esta tabla corresponde en forma idéntica a la Tabla A.2.4-1 del Reglamento Colombiano de Construcciones 
+Sismo Resistentes NSR-10, con la única excepción que en la definición de los perfiles Tipo E con espesores mayores 
+de 3 m el límite para la resistencia al corte no drenado, 
+us , el valor límite es 50 kPa (
+0.5
+
+ kgf/cm2) en el Reglamento 
+NSR-10. 
+ 
+Excepciones: Donde no se conozcan con suficiente detalle las propiedades del suelo para determinar el tipo de perfil 
+de suelo, debe acometerse una investigación geotécnica del sitio con un alcance suficiente para determinar el tipo de 
+perfil de suelo. No deben suponerse tipos de perfil de suelo E o F, a menos que la entidad contratante de los estudios y 
+construcción del puente determine que los tipos E o F pueden estar presentes en el sitio o en el evento en el que así 
+se establezca por medio de datos geotécnicos. 
+ 
+Donde: 
+sv 
+= 
+velocidad promedio de la onda de cortante para los 30 m superiores del perfil de suelo 
+N 
+= 
+número de golpes promedio del Ensayo de Penetración Estándar (SPT) en golpes/píe, (Norma ASTM 
+D1586) para los 30 m superiores del perfil de suelo 
+us  
+= 
+resistencia promedio al cortante no drenado para los 30 m superiores del perfil de suelo en MPa 
+[Norma NTC 1527 (ASTM D2166) o la norma NTC 2041 (ASTM D2850)]  
+IP 
+= 
+índice de plasticidad (Norma ASTM D4318)  
+w 
+= 
+contenido de humedad (Norma ASTM D2216)  
+ 
+ 
+Tabla C3.10.3.1-1 — Pasos para la Clasificación del Tipo de Perfil de Suelo 
+ 
+Paso 
+Descripción 
+1 
+Verifique las cuatro categorías para el Tipo de Perfil de Suelo F en la Tabla 3.10.3.1-1, las cuales 
+requieren la utilización del Procedimiento Particular de Sitio. Si el sitio corresponde a cualquiera de estas 
+categorías, clasifique el sitio como Perfil de Tipo F y realice evaluación particular de sitio. 
+2 
+Verifique la existencia de un estrato con 
+3
+H 
+ m de arcilla blanda, definida como un suelo con 
+20
+IP 
+, 
+40%
+w 
+ y 
+25
+us 
+ kPa (
+0.25
+
+ kgf/cm2). Si estos criterios se cumplen, clasifique el sitio como Tipo de 
+Perfil E. 
+3 
+Clasifique el sitio en uno de los Tipos de Perfil de Suelo de la Tabla 3.10.3.1-1 utilizando uno de los 
+siguientes tres procedimientos para calcular los valores de los siguientes parámetros: 
+ 
+• 
+sv para los 30 m superiores del perfil (Método 
+sv ) 
+• 
+N para los 30 m superiores del perfil (Método N ) 
+• 
+ch
+N
+ para los estratos de suelos no cohesivos (
+20
+IP 
+) en los 30 m superiores del perfil y 
+us para los 
+estratos de suelos cohesivos (
+20
+IP 
+) para los 30 m superiores del perfil (Método 
+us ) 
+ 
+Para efecto de realizar estos cálculos, el perfil de suelo debe subdividirse en n estratos diferenciados de 
+suelo y roca, y en los métodos que se presentan a continuación la variable i a uno de estos estratos que 
+van desde 1 hasta n . 
+ 
+Método A: método 
+sv 
+ 
+La velocidad media de la onda de cortante para los 30 m superiores del perfil se obtiene por medio de: 
+ 
+
+=== PDF PAGE 57 ===
+ 
+SECCIÓN 3 
+3-53 
+ 
+1
+1
+n
+i
+i
+s
+n
+i
+i
+si
+d
+v
+d
+v
+
+
+
+
+
+ 
+ 
+donde: 
+id 
+= espesor del estrato i , localizado dentro de los 30 m superiores del perfil 
+n 
+= número de estratos de suelo localizados en los 30 m superiores del perfil de suelo. 
+si
+v 
+= velocidad media de la onda de cortante del suelo del estrato i , medida en campo, en m/s 
+sv 
+= velocidad promedio de la onda de cortante para los 30 m superiores del perfil de suelo 
+1
+n
+i
+i
+d
+
+ = 30 m siempre 
+ 
+Método B: método N 
+ 
+El número medio de golpes del ensayo de penetración estándar en cualquier perfil de suelo, 
+indistintamente que esté integrado por suelos no cohesivos o cohesivos, se obtiene por medio de: 
+ 
+1
+1
+n
+i
+i
+n
+i
+i
+i
+d
+N
+d
+N
+
+
+
+
+
+ 
+ 
+donde: 
+i
+N 
+= número de golpes por píe obtenidos en el ensayo de penetración estándar, realizado in situ de 
+acuerdo con la norma ASTM D1586, haciendo corrección por energía N60, correspondiente al 
+estrato i . El valor de 
+i
+N a emplear para obtener el valor medio, no debe exceder 100. 
+N 
+= número de golpes promedio del Ensayo de Penetración Estándar (SPT) en golpes/píe, (Norma 
+ASTM D 1586) para los 30 m superiores del perfil de suelo 
+ 
+Método C: método 
+us 
+ 
+En los estratos de suelos no cohesivos localizados en los 30 m superiores del perfil debe emplearse, la 
+siguiente relación, la cual se aplica únicamente a los m estratos de suelos no cohesivos: 
+ 
+1
+s
+ch
+m
+i
+i
+i
+d
+N
+d
+N
+
+
+
+ 
+ 
+donde: 
+s
+d 
+= es la suma total de los espesores de los m estratos de suelos no cohesivos localizados dentro de 
+los 30 m superiores del perfil. 
+m 
+= número de estratos de suelo no cohesivo localizados en los 30 m superiores del perfil de suelo. 
+chi
+N
+ = número de golpes del Ensayo de Penetración Estándar (SPT) en golpes/píe, (Norma ASTM D 
+1586) para el estrato i de suelo no cohesivo (no debe exceder 100 golpes por píe en la anterior 
+ecuación) 
+ch
+N
+ = número de golpes promedio del Ensayo de Penetración Estándar (SPT) en golpes/píe, para los 
+estratos de suelos no cohesivos localizados en los 30 m superiores del perfil de suelo 
+ 
+Para la resistencia promedio al corte no drenado, 
+us , obtenida de ensayos en los estratos de suelos 
+cohesivos localizados en los 30 m superiores del perfil debe emplearse la siguiente relación, la cual se 
+aplica únicamente a los k estratos de suelos cohesivos: 
+ 
+1
+c
+u
+k
+i
+i
+ui
+d
+s
+d
+s
+
+
+
+ 
+(A.2.4-4) 
+ 
+
+=== PDF PAGE 58 ===
+                                                      SECCIÓN 3  
+ 3-54 
+ 
+donde: 
+ 
+c
+d 
+= es la suma de los espesores de los k estratos de suelos cohesivos localizados dentro de los 30 m 
+superiores del perfil 
+k 
+= número de estratos de suelo cohesivo localizados en los 30 m superiores del perfil de suelo. 
+ui
+s 
+= es la resistencia al corte no drenado en kPa del estrato i , la cual no debe exceder 250 kPa (2.5 
+kgf/cm²) para realizar el promedio ponderado. Esta resistencia se mide cumpliendo la norma 
+NTC 1527 (ASTM D2166) o la norma NTC 2041 (ASTM D2850) 
+us 
+= es la resistencia promedio al corte no drenado para los estratos de suelos cohesivos localizados 
+en los 30 m superiores del perfil de suelo 
+ 
+Notas:   
+1. Cuando se use el Método B, los valores de N son para estratos de suelos no cohesivos, suelos cohesivos y roca dentro de 
+los 30 m superiores. Donde se obtenga rechazo en una capa de roca, N debe tomarse como 100 golpes/píe. 
+2. Cuando se use el Método C, si el tipo de perfil de suelo que resulta de los valores de 
+ch
+N
+ y 
+us difiere, debe seleccionarse 
+el tipo de perfil de suelo que conduce a los mayores factores de sitio y respuesta espectral de diseño en el intervalo de 
+periodos de interés. Por ejemplo, si 
+ch
+N
+tiene un valor de 20 golpes/píe y 
+us tiene un igual a 40 kPa (0.4 kgf/cm2), el tipo 
+de perfil se clasificaría como D o E de acuerdo con el Método C y de acuerdo con la definición de la clase de sitio de la 
+Tabla 3.10.3.1-1. En este ejemplo, para respuestas espectrales de aceleración relativamente bajas y para movimientos de 
+periodo largo, la Tabla 3.10.3.2-3 indica que los factores de sitio son mayores para el Tipo de Perfil E. Sin embargo, para 
+respuestas espectrales de aceleración de periodo corto relativamente altas (
+0.75
+S
+S 
+), los factores de sitio de periodo 
+corto, 
+a
+F , son mayores para un Tipo de Perfil D. 
+ 
+3.10.3.2 — Factores de Sitio — Los factores de sitio 
+pga
+F
+, 
+a
+F y 
+v
+F especificados en las Tablas 3.1 0.3.2-1, 
+3.10.3.2-2, y 3.10.3.2-3, respectivamente, deben usarse 
+para periodo de vibración cero, para el intervalo de 
+periodos de vibración cortos, y para periodos de vibración 
+largos, 
+respectivamente. 
+Estos 
+factores 
+deben 
+determinarse usando el Tipo de Perfil de Suelo dado en la 
+Tabla 3.10.3.1-1 y los valores obtenidos de los mapas 
+para los coeficientes PGA, 
+S
+S y 
+1S , presentados en las 
+Figuras 3.10.2.1-1 a 3.10.2.1-3. 
+ 
+C3.10.3.2 — El Tipo de Perfil de Suelo B (roca blanda) se 
+toma como la categoría de sitio de referencia para los mapas 
+presentados. La roca del Tipo de Perfil de Suelo B define la 
+condición para la cual el factor de sitio es 1.0. Los Tipos de 
+Perfil de Suelo A, C, D, y E tienen conjuntos separados de 
+factores de sitio para periodo cero (
+pga
+F
+), el intervalo de 
+periodos cortos (
+a
+F ) y el intervalo de periodos largos (
+v
+F ), 
+como se indica en las Tablas 3.10.3.2-1, 3.10.3.2-2, y 
+3.10.3.2-3. Estos factores de sitio aumentan generalmente a 
+medida que el perfil de suelo se torna más blando (al ir del 
+Tipo de Perfil de Suelo A a E). Excepto para el Tipo de Perfil 
+de Suelo A (roca dura), los factores también disminuyen a 
+medida que el nivel de movimiento del terreno aumenta, 
+debido al comportamiento fuertemente no lineal del suelo. 
+Para un Tipo de Perfil de Suelo dado, C, D, o E, estos factores 
+de sitio no lineales incrementan más el movimiento del 
+terreno en áreas con movimientos en roca más bajos que en 
+áreas con movimiento en roca más alto. 
+ 
+ 
+Tabla 3.10.3.2-1 — Valores del factor de Sitio, 
+pga
+F
+, en el  
+período de vibración cero del Espectro de Aceleraciones 
+ 
+Tipo de 
+Perfil 
+Intensidad de los movimientos sísmicos (Véase la Nota 1) 
+0.1
+PGA 
+ 
+0.2
+PGA 
+ 
+0.3
+PGA 
+ 
+0.4
+PGA 
+ 
+0.5
+PGA 
+ 
+A 
+0.8 
+0.8 
+0.8 
+0.8 
+0.8 
+B 
+1.0 
+1.0 
+1.0 
+1.0 
+1.0 
+C 
+1.2 
+1.2 
+1.1 
+1.0 
+1.0 
+D 
+1.6 
+1.4 
+1.2 
+1.1 
+1.0 
+E 
+2.5 
+1.7 
+1.2 
+0.9 
+0.9 
+F 
+véase nota 2 
+véase nota 2 
+véase nota 2 
+véase nota 2 
+véase nota 2 
+Notas: 
+1. Se debe usar una interpolación lineal para valores intermedios de PGA 
+2. Para el perfil tipo F debe realizarse un estudio de sitio particular para el lugar 
+específico y debe llevarse a cabo un análisis de amplificación de onda. 
+ 
+
+=== PDF PAGE 59 ===
+ 
+SECCIÓN 3 
+3-55 
+ 
+ 
+ 
+Tabla 3.10.3.2-2 — Valores del factor de Sitio, 
+a
+F , en el  
+intervalo de períodos de vibración cortos del Espectro de Aceleraciones 
+ 
+Tipo de 
+Perfil 
+Coeficiente de aceleración espectral para período de vibración de 0.2s 
+(Véase la Nota 1) 
+0.25
+S
+S 
+ 
+0.50
+S
+S 
+ 
+0.75
+S
+S 
+ 
+1.00
+S
+S 
+ 
+1.25
+S
+S 
+ 
+A 
+0.8 
+0.8 
+0.8 
+0.8 
+0.8 
+B 
+1.0 
+1.0 
+1.0 
+1.0 
+1.0 
+C 
+1.2 
+1.2 
+1.1 
+1.0 
+1.0 
+D 
+1.6 
+1.4 
+1.2 
+1.1 
+1.0 
+E 
+2.5 
+1.7 
+1.2 
+0.9 
+0.9 
+F 
+véase nota 2 
+véase nota 2 
+véase nota 2 
+véase nota 2 
+véase nota 2 
+Notas: 
+1. Se debe usar una interpolación lineal para valores intermedios de 
+S
+S 
+2. Para el perfil tipo F debe realizarse un estudio de sitio particular para el lugar 
+específico y debe llevarse a cabo un análisis de amplificación de onda. 
+ 
+ 
+ 
+Tabla 3.10.3.2-3 — Valores del factor de Sitio, 
+v
+F , en el  
+intervalo de períodos de vibración largos del Espectro de Aceleraciones 
+ 
+Tipo de 
+Perfil 
+Coeficiente de aceleración espectral para período de vibración de 1.0s 
+(Véase la Nota 1) 
+1
+0.10
+S 
+ 
+1
+0.20
+S 
+ 
+1
+0.30
+S 
+ 
+1
+0.40
+S 
+ 
+1
+0.50
+S 
+ 
+A 
+0.8 
+0.8 
+0.8 
+0.8 
+0.8 
+B 
+1.0 
+1.0 
+1.0 
+1.0 
+1.0 
+C 
+1.7 
+1.6 
+1.5 
+1.4 
+1.3 
+D 
+2.4 
+2.0 
+1.8 
+1.6 
+1.5 
+E 
+3.5 
+3.2 
+2.8 
+2.4 
+2.4 
+F 
+véase nota 2 
+véase nota 2 
+véase nota 2 
+véase nota 2 
+véase nota 2 
+Notas: 
+1. Se debe usar una interpolación lineal para valores intermedios de 
+1S 
+2. Para el perfil tipo F debe realizarse un estudio de sitio particular para el lugar 
+específico y debe llevarse a cabo un análisis de amplificación de onda. 
+ 
+ 
+3.10.4 — Caracterización de la Amenaza Sísmica 
+ 
+ 
+3.10.4.1 — Espectro de Diseño — Debe utilizarse el 
+espectro 
+de 
+diseño 
+con 
+cinco 
+por 
+ciento 
+de 
+amortiguamiento como se especifica en la Figura 
+3.10.4.1-1. Este espectro debe calcularse usando los 
+valores obtenidos de los mapas para los coeficientes 
+PGA, 
+S
+S y 
+1S , presentados en las Figuras 3.10.2.1-1 a 
+3.10.2.1-3, escalados por los factores de sitio del periodo 
+cero, del intervalo corto de periodos, y del intervalo de 
+periodos largos, PGA, 
+S
+S y 
+1S , respectivamente. 
+ 
+ 
+C3.10.4.1 — La porción de periodos largos del espectro de 
+respuesta 
+de 
+la 
+Figura 
+3.10.4.1-1 
+es 
+inversamente 
+proporcional al periodo, T . En las ediciones previas de este 
+Código, esta porción del espectro era inversamente 
+proporcional a 
+2 3
+T
+. La consecuencia de este cambio es que 
+las aceleraciones espectrales para periodos mayores que 1.0s 
+son menores que las especificadas anteriormente (para los 
+mismos aceleración del terreno y tipo de suelo), y mayores 
+que las especificadas anteriormente para periodos menores 
+que 1.0s (pero mayores que 
+sT ). Este cambio es consistente 
+con las características observadas de los espectros de 
+respuesta calculados con movimientos del terreno registrados. 
+Esta forma revisada se recomienda en publicaciones recientes 
+de NCHRP (2002, 2006), MCEER/ATC (2003), y FHWA 
+(2006). 
+ 
+Para periodos mayores de más o menos 3s , se ha observado 
+que en ciertos entornos sísmicos los desplazamientos 
+espectrales tienden a un valor constante lo que implica que el 
+
+=== PDF PAGE 60 ===
+                                                      SECCIÓN 3  
+ 3-56 
+ 
+espectro de aceleraciones se torna inversamente proporcional 
+al periodo para estos periodos. Consecuentemente, el espectro 
+de las Figuras 3.10.4.1-1 (y de la Ec. 3.10.4.2-5) puede 
+representar resultados conservadores para puentes de periodo 
+largo (mayores que más o menos 3s ). 
+ 
+ 
+ 
+ 
+Figura 3.10.4.1-1 — Espectro de aceleraciones de diseño para 5% de amortiguamiento 
+ 
+3.10.4.2 — Coeficiente Elástico de Respuesta Sísmica 
+— Para periodos iguales o menores que 
+0
+T , el coeficiente 
+sísmico elástico para el modo de vibración m , 
+sm
+C
+, debe 
+ser: 
+ 
+
+
+0
+m
+sm
+s
+DS
+s
+T
+C
+A
+S
+A
+T
+
+
+
+
+
+
+
+
+
+ 
+(3.10.4.2-1)  
+ 
+en el cual: 
+ 
+s
+pga
+A
+F
+PGA
+
+ 
+(3.10.4.2-2)  
+ 
+DS
+a
+S
+S
+F S
+
+ 
+(3.10.4.2-3)  
+ 
+donde: 
+ 
+PGA = coeficiente de aceleración pico del terreno en 
+roca (Perfil de Suelo Tipo B)  
+S
+S = coeficiente de aceleración espectral de respuesta 
+horizontal para un período de vibración de 0.2 
+segundos en roca (Perfil de Suelo Tipo B)  
+m
+T = período de vibración del modo de vibración m en 
+segundos 
+0
+T 
+= período de vibración de referencia empleado 
+para definir la forma espectral e igual a 0.2 
+segundos 
+S
+T = período de vibración que define el punto en el 
+cual el espectro de aceleraciones cambia de la 
+zona donde es independiente del período a ser 
+inversamente proporcional al período 
+1
+D
+DS
+S
+S
+
+, 
+en segundos 
+C3.10.4.2 — Un sismo puede excitar varios modos de vibrar 
+del puente y, por ende, el coeficiente elástico de respuesta 
+sísmica debería encontrarse para cada modo relevante. 
+ 
+La discusión del método de un sólo modo en el Comentario 
+de 4.7.4.3.2 ilustra la relación entre el período, 
+m
+C
+, y las 
+fuerzas sísmicas cuasi-estáticas, pe(x). 
+ 
+En el método de un sólo modo, la estructura se analiza bajo 
+estas fuerzas sísmicas. En el método multimodal, la estructura 
+se analiza para varios conjuntos de fuerzas sísmicas, cada una 
+de las cuales corresponde al periodo y la forma de uno de los 
+modos de vibración, y los resultados se combinan por medio 
+de métodos aceptables, tales como el método de la 
+Combinación Cuadrática Completa como lo requiere 
+4.7.4.3.3. 
+sm
+C
+ se aplica al peso, no a la masa. 
+ 
+
+=== PDF PAGE 61 ===
+ 
+SECCIÓN 3 
+3-57 
+ 
+Para periodos mayores o iguales a 
+0
+T y menores o 
+iguales a 
+S
+T , el coeficiente sísmico elástico de respuesta 
+sísmica, 
+sm
+C
+, debe tomarse como: 
+ 
+sm
+DS
+C
+S
+
+ 
+(3.10.4.2-4)  
+ 
+Para periodos mayores a 
+S
+T , l coeficiente sísmico elástico 
+de respuesta sísmica, 
+sm
+C
+, debe tomarse como: 
+ 
+1
+D
+sm
+m
+S
+C
+T
+
+ 
+(3.10.4.2-5)  
+ 
+en el cual: 
+ 
+1
+1
+D
+v
+S
+F S
+
+ 
+(3.10.4.2-3)  
+ 
+donde: 
+ 
+1S 
+= coeficiente de aceleración espectral de respuesta 
+horizontal para un período de vibración de 1.0 
+segundos en roca (Perfil de Suelo Tipo B)  
+ 
+3.10.5 — Clasificación Operacional — Para efectos de 
+3.10, la entidad contratante de los diseños y construcción 
+del puente deben clasificarlo dentro de una de las tres 
+categorías operacionales siguientes: 
+ 
+ 
+Puentes críticos, 
+ 
+Puentes esenciales, u 
+ 
+Otros puentes. 
+ 
+Los criterios para designar el puente dentro de una de 
+estas tres categorías operacionales deben estar basados 
+en consideraciones acerca de su importancia con 
+respecto a determinantes como aspectos sociales, de 
+supervivencia, de seguridad y de defensa. Al clasificar el 
+puente, debe tenerse en cuenta la posibilidad de cambios 
+futuros en las condiciones y los requisitos. 
+ 
+ 
+3.10.6 — Zonas de Desempeño Sísmico — Todo puente 
+debe asignarse a una de cuatro zonas de desempeño 
+sísmico de acuerdo con la Tabla 3.10.6-1 usando el valor 
+de 
+1
+D
+S
+ obtenido por medio de la Ec. 3.10.4.2-6. 
+ 
+C3.10.6 — Estas zonas sísmicas reflejan la variación del 
+riesgo sísmico en el país y son usadas para permitir diferentes 
+requisitos para métodos de análisis, longitudes mínimas de 
+apoyos, detalles de diseño de columnas, y procedimientos de 
+diseño de cimentaciones y estribos. 
+ 
+ 
+ 
+Tabla 3.10.6-1 — Zonas de Desempeño Sísmico 
+ 
+Coeficiente de aceleración 
+espectral 
+1
+D
+S
+ 
+Zona de 
+Desempeño 
+Sísmico 
+1
+0.15
+D
+S
+
+  
+1 
+1
+0.15
+0.30
+D
+S
+
+
+ 
+2 
+1
+0.30
+0.50
+D
+S
+
+
+ 
+3 
+1
+0.50
+D
+S
+
+ 
+4 
+ 
+ 
+ 
+ 
+ 
+
+=== PDF PAGE 62 ===
+                                                      SECCIÓN 3  
+ 3-58 
+ 
+3.10.7 — Factores de Modificación de Respuesta 
+ 
+3.10.7.1 — General — Con el fin de aplicar los factores 
+de modificación de respuesta, R , que se especifican 
+aquí, los detalles estructurales deben satisfacer las 
+disposiciones de 5.10.2.2, 5.10.11, y 5.13.4.6. 
+ 
+Las fuerzas sísmicas de diseño para subestructuras y las 
+conexiones entre partes de la estructura, enumeradas en 
+la Tabla 3.10.7.1-2, cumpliendo con las excepciones que 
+se anotan aquí, deben determinarse dividiendo las fuerzas 
+que resulten del análisis elástico del puente por el factor 
+de modificación de respuesta apropiado, R , como se 
+define 
+en 
+las 
+Tablas 
+3.10.7.1-1 
+y 
+3.1 
+0.7.1-2, 
+respectivamente. 
+ 
+Como alternativa al uso de los factores R , especificados 
+para conexiones en la Tabla 3.10.7.1-2, puede diseñarse 
+juntas monolíticas entre elementos estructurales y/o 
+estructuras, tales como la conexión columna-cimentación, 
+para transmitir las fuerzas máximas que pueden 
+desarrollarse en la plastificación inelástica de la columna 
+o de pórticos con varias columnas como se especifica en 
+3.10.9.4.3. 
+ 
+Si se usa un método de análisis cronológico inelástico, 
+debe tomarse el factor de modificación de respuesta igual 
+a la unidad (
+1.0
+R 
+) para la subestructura y todas las 
+conexiones. 
+ 
+C3.10.7.1 — Este Código reconoce que es antieconómico 
+diseñar un puente para resistir elásticamente grandes 
+terremotos. Se supone que las columnas se deforman 
+inelásticamente cuando las fuerzas sísmicas exceden su nivel 
+de diseño, el cual se establece dividiendo la fuerza calculada 
+elásticamente por el factor R apropiado. 
+ 
+Los factores R para conexiones son menores que los de los 
+elementos de la subestructura para preservar la integridad del 
+puente bajo estas cargas extremas. Para las juntas de 
+expansión en la superestructura y para las conexiones entre la 
+superestructura y los estribos, la aplicación de los factores R 
+resulta en magnificación de la fuerzas. La conexiones que 
+transfieren fuerza de una a otra parte de la estructura incluyen, 
+pero no están limitadas a, soportes fijos, soportes de 
+expansión con, STUs, o amortiguadores, y llaves de cortante. 
+Para soportes unidireccionales, estos factores R se usan 
+solamente en la dirección restringida. En general, las fuerzas 
+determinadas con base en rotulación plástica serán menores 
+que las que se obtienen usando la Tabla 3.10. 7.1-2, lo que 
+resulta en un diseño más económico. 
+ 
+ 
+Tabla 3.10.7.1-1 — Factores de Modificación de Respuesta — Subestructuras 
+ 
+Subestructura 
+Categoría Operacional 
+Crítica 
+Esencial 
+Otra 
+Pilares tipo muro-dimensión mayor 
+1.5 
+1.5 
+2.0 
+Pórticos de concreto reforzado 
+ 
+ 
+ 
+• 
+Pilas verticales únicamente 
+1.5 
+2.0 
+3.0 
+• 
+Con pilas inclinadas 
+1.5 
+1.5 
+2.0 
+Columnas solas 
+1.5 
+2.0 
+3.0 
+Pórticos 
+de 
+acero 
+o 
+compuestos 
+hacer/concreto 
+ 
+ 
+ 
+• 
+Pilas verticales únicamente 
+1.5 
+3.5 
+5.0 
+• 
+Con pilas inclinadas 
+1.5 
+2.0 
+3.0 
+Pórticos con múltiples columnas  
+1.5 
+3.5 
+5.0 
+ 
+ 
+ 
+Tabla 3.10.7.1-2 — Factores de Modificación de respuesta — Conexiones 
+ 
+Conexión 
+Todas las categorías Operacionales 
+Superestructura a estribo 
+0.8 
+Juntas de expansión en un vano de la superestructura 
+0.8 
+Columnas, pilares, o pilas a la viga o la superestructura 
+1.0 
+Columnas o pilares a la cimentación 
+1.0 
+ 
+ 
+ 
+3.10.7.2 — Aplicación — Debe suponerse que las 
+fuerzas sísmicas actúan en cualquier dirección horizontal. 
+ 
+Debe usarse el factor R apropiado en ambas direcciones 
+ortogonales de la subestructura. 
+C3.10.7.2 — Usualmente los ejes ortogonales son los ejes 
+longitudinal y transversal del puente. En el caso de puentes 
+curvos, el eje longitudinal puede ser la cuerda que une los dos 
+estribos. 
+ 
+Puede tratarse los pilares tipo muro como columnas anchas en 
+
+=== PDF PAGE 63 ===
+ 
+SECCIÓN 3 
+3-59 
+ 
+ 
+Un pilar de concreto tipo muro puede analizarse como una 
+columna sola en la dirección débil si se satisfacen todas 
+las disposiciones para columnas, como se especifican en 
+la Sección 5. 
+ 
+la dirección fuerte, siempre que se use el factor R apropiado 
+en esa dirección. 
+ 
+3.10.8 — Combinación de los efectos de las fuerzas 
+sísmicas — Las fuerzas sísmicas elásticas resultantes 
+del análisis en dos direcciones perpendiculares en cada 
+uno de las direcciones principales del componente deben 
+combinarse para formar los dos casos de carga 
+siguientes: 
+ 
+ 
+100 por ciento de los valores absolutos de las fuerzas 
+en 
+una 
+de 
+las 
+direcciones 
+perpendiculares 
+combinados con el 30 por ciento de los valores 
+absolutos de las fuerzas en la segunda dirección 
+perpendicular, y 
+ 
+100 por ciento de los valores absolutos de las fuerzas 
+en la segunda dirección perpendicular combinados 
+con el 30 por ciento de los valores absolutos de las 
+fuerzas en la primera dirección perpendicular. 
+ 
+Cuando 
+las 
+fuerzas 
+de 
+las 
+conexiones 
+de 
+las 
+cimentaciones o entre las cimentaciones y las columnas 
+se determinan de la plastificación de las columnas 
+especificada en 3.10.9.4.3, pueden determinarse las 
+fuerzas 
+resultantes 
+sin 
+considerar 
+los 
+casos 
+de 
+combinación de carga especificados aquí. Para los fines 
+de esta disposición, debe entenderse "fuerzas de 
+conexiones de columnas " como el cortante y el momento, 
+calculados con base en la formación de articulaciones 
+plásticas. La carga axial debe tomarse como la resultante 
+de la combinación de carga apropiada con la carga axial, 
+si existe, asociada con la articulación plástica tomada 
+como EQ . Si una pila se diseña como una columna como 
+se especifica en 3.10.7.2, debe aplicarse esta exención en 
+la dirección débil de la pila donde se usen las fuerzas 
+resultantes de la articulación plástica. Los casos de 
+combinación de carga especificados deben usarse en la 
+dirección fuerte del pilar. 
+ 
+C3.10.8 — La excepción para las combinaciones de carga 
+indicada al final de esta Sección debería aplicarse también a 
+los puentes en la Zona 2 cuando las fuerzas se determinen de 
+la plastificación de las columnas. 
+ 
+3.10.9 — Cálculo de las Fuerzas de Diseño 
+ 
+ 
+3.10.9.1 — Generalidades — Para puentes de una sola 
+luz, independientemente de la zona sísmica, la fuerza 
+mínima de conexión de diseño en la dirección restringida 
+entre la superestructura y la subestructura no debe ser 
+menor que el producto del coeficiente de aceleración, 
+S
+A , 
+especificado 
+en 
+la 
+Ec. 
+3.10.4.2-2, 
+y 
+las 
+cargas 
+permanentes aferentes. 
+ 
+Las longitudes mínimas en los apoyos de los puentes con 
+varias luces deben cumplir con 4.7.4.4 o con Unidades de 
+Transmisión de Impacto (STU), y deben proveerse con 
+amortiguadores. 
+ 
+C3.10.9.1 — Esta Sección se refiere a los efectos de la 
+superestructura que se llevan a la subestructura. Los estribos 
+de puentes de luces múltiples, pero no de puentes de una sola 
+luz, y muros de contención están sometidos a presiones del 
+suelo incrementadas por la aceleración como se especifica en 
+los Artículos 3.11.4 y 11.6.5. Las aletas de muros 
+[Wingwalls] en estructuras de una sola luz no se cubren en su 
+totalidad en es te momento, y el Ingeniero debería utilizar su 
+criterio en esta área. 
+ 
+3.10.9.2 — Zona Sísmica 1 — Para los puentes en la 
+Zona Sísmica 1 donde el coeficiente de aceleración, 
+S
+A , 
+como se especifica en la Ec. 3.10.4.2-2, es menor que 
+0.05, la fuerza horizontal de diseño de la conexión en la 
+dirección restringida no debe ser menor que 0.15 veces la 
+reacción vertical debida a la carga aferente permanente y 
+C3.10.9.2 — Estos requisitos se desarrollaron así, porque 
+como se especifica en 4.7.4, no se requiere generalmente un 
+análisis sísmico para los puentes en la Zona 1. Estos valores 
+por defecto se usan como fuerzas mínimas de diseño en lugar 
+de análisis rigurosos. La división de la Zona 1 en el valor para 
+el coeficiente de aceleración, 
+S
+A , de 0.05 reconoce que, en las 
+
+=== PDF PAGE 64 ===
+                                                      SECCIÓN 3  
+ 3-60 
+ 
+las cargas vivas aferentes que se supone hay en el 
+momento de la ocurrencia de un sismo. 
+ 
+Para todos los demás sitios en la Zona Sísmica 1, la 
+fuerza horizontal de diseño de conexiones en las 
+direcciones restringidas no debe ser menor que 0.25 
+veces la reacción vertical debida a la carga aferente 
+permanente y las cargas vivas que se supone hay en el 
+momento de la ocurrencia de una sismo. 
+ 
+La fuerza horizontal de diseño de la conexión debe 
+dirigirse desde el punto de aplicación a través de la 
+subestructura y hasta los elementos de la cimentación. 
+ 
+Para 
+cada 
+elemento 
+no 
+interrumpido 
+de 
+la 
+superestructura, la carga aferente permanente en la línea 
+de los apoyos fijos, usada para determinar la fuerza 
+longitudinal de diseño de la conexión, debe ser la carga 
+permanente total del segmento. 
+ 
+Si cada apoyo que sostiene un elemento no interrumpido 
+o simplemente apoyado está restringido en la dirección 
+transversal, la carga aferente permanente usada para 
+determinar la fuerza de diseño de la conexión debe ser la 
+reacción de la carga permanente en el apoyo. 
+ 
+Cada apoyo elastomérico y su conexión a las placas de 
+mampostería y de base [masonry and sole plates] deben 
+diseñarse para resistir las fuerzas sísmicas horizontales 
+de diseño transmitidas a través del apoyo. Para todos los 
+puentes en la Zona Sísmica 1 y todos los puentes de una 
+sola luz, estas fuerzas sísmicas de cortante no deben ser 
+menores que la fuerzas de la conexión especificada aquí. 
+ 
+partes del país con muy baja sismicidad, las fuerzas sísmicas 
+en las conexiones son muy pequeñas. 
+ 
+Si cada soporte que carga un segmento continuo o una luz 
+simplemente apoyada es un soporte elastomérico, no hay 
+direcciones restringidas debido a la flexibilidad del soporte. 
+ 
+Las fuerzas laterales de conexión se transfieren de la 
+superestructura a los elementos de la cimentación a través de 
+la subestructura. Debería considerarse en el diseño las fuerzas 
+en esta ruta de carga causada por cargas sísmicas y por otras 
+cargas laterales. Si cada soporte que carga un segmento 
+continuo o una luz simplemente apoyada es un soporte 
+elastomérico, puede no haber direcciones completamente 
+restringidas debido a la flexibilidad de los soportes. Sin 
+embargo, las fuerzas transmitidas a través de estos soportes a 
+la subestructura y a los elementos de la cimentación deberían 
+determinarse de acuerdo con este Artículo y con el Artículo 
+14.6.3. 
+ 
+La magnitud de la carga viva que se supone hay en el 
+momento del terremoto debería ser consistente con el valor de 
+eq
+
+ usado en conjunto con la Tabla 3.4.1-1. 
+ 
+3.10.9.3 — Zona Sísmica 2 — Las estructuras 
+localizadas en la Zona Sísmica 2 deben analizarse de 
+acuerdo con los requisitos mínimos especificados en 
+4.7.4.1 y 4.7.4.3. 
+ 
+Excepto para las cimentaciones, las fuerzas sísmicas de 
+diseño para todos los componentes, incluyendo pórticos 
+sobre pilas y muros de contención, deben determinarse 
+dividiendo las fuerzas sísmicas elásticas, obtenidas en 
+3.10.8, por el factor de modificación de respuesta, R , 
+apropiado especificado en la Tabla 3.10.7.1-1. 
+ 
+Las fuerzas sísmicas de diseño para las cimentaciones, 
+distintas de pórticos sobre pilas y muros de contención, 
+deben determinarse dividiendo las fuerzas sísmicas 
+elásticas, obtenidas en 3.10.8, por la mitad del factor de 
+modificación de respuesta, R , de la Tabla 3.10.7.1-1, 
+para el componente de la subestructura al que están 
+conectadas. El valor de 
+2
+R
+ no debe ser menor que la 
+unidad (1.0). 
+ 
+Cuando un grupo de carga diferente al de Evento Extremo 
+1, especificado en la Tabla 3.4.1-1, controla el diseño de 
+las columnas, debe considerarse la posibilidad de que las 
+fuerzas sísmicas transferidas a la cimentación puedan ser 
+mayores que las calculadas usando el procedimiento 
+anteriormente 
+especificado, 
+debido 
+a 
+la 
+posible 
+sobrerresistencia de las columnas. 
+ 
+C3.10.9.3 — Este Artículo especifica las fuerzas de diseño 
+para cimentaciones que incluyen las zapatas, los dados y las 
+pilas. Las fuerzas de diseño son esencialmente el doble de las 
+fuerzas sísmicas de diseño de las columnas. Éste es 
+generalmente conservador y se adoptó para simplificar el 
+procedimiento de diseño para los puentes en la Zona 2. Sin 
+embargo, si las fuerzas sísmicas no controlan el diseño de las 
+columnas y de los pilares existe una posibilidad que durante el 
+terremoto las cimentaciones 
+ 
+Sean sometidas a fuerzas mayores que las fuerzas de diseño. 
+Por ejemplo, esto puede ocurrir debido sobrerresistencia 
+involuntaria de las columnas las cuales pueden exceder la 
+capacidad de las cimentaciones. Puede estimarse este efecto 
+usando un factor de resistencia, ϕ, de 1.3 para columnas de 
+concreto reforzado y de 1.25para columnas de acero 
+estructural. También es posible que incluso en casos en donde 
+la carga sísmica controle el diseño de la columna, las 
+columnas puedan no tener suficiente resistencia a cortante 
+para permitir el desarrollo de un mecanismo dúctil de flexión, 
+permitiendo en cambio una falla frágil. De nuevo, esta 
+situación se debe a la posible sobrerresistencia en la capacidad 
+a flexión de las columnas y podría prevenirse incrementando 
+arbitrariamente la cortante de diseño de la columna por el 
+factor de sobrerresistencia citado arriba. 
+ 
+Se ha discutido ampliamente el diseño conservador, y en 
+algunos casos el subdiseño, de las columnas y las 
+cimentaciones en la Zona 2 basado en el procedimiento 
+simplificado de este Artículo (Gajer and Wagh, 1994). A la la 
+
+=== PDF PAGE 65 ===
+ 
+SECCIÓN 3 
+3-61 
+ 
+de la exposición anterior, se recomienda tener en cuenta para 
+puentes críticos o esenciales en la Zona 2 el uso de las fuerzas 
+especificadas en el Artículo 3.10.9.4.3 para las cimentaciones 
+en las Zonas 3 y 4. Debe usarse las resistencias últimas del 
+suelo y de las pilas con las fuerzas sísmicas de diseño 
+especificadas para la cimentación. 
+ 
+3.10.9.4 — Zonas Sísmicas 3 y 4 
+ 
+ 
+3.10.9.4.1 
+— 
+Generalidades 
+— 
+Las 
+estructuras 
+localizadas en las Zonas 3 y 4 deben analizarse de 
+acuerdo con los requisitos mínimos especificados en 
+4.7.4.1 y 4.7.4.3. Las fuerzas de diseño de cada 
+componente' deben ser las menores de las determinadas 
+usando: 
+ 
+ 
+Las disposiciones de 3.10.9.4.2; o 
+ 
+Las disposiciones de 3.10.9.4.3, 
+ 
+para todos los componentes de una columna o pórtico, 
+sus cimentaciones y sus conexiones. 
+ 
+C3.10.9.4.1 — En general, las fuerzas de diseño que resultan 
+de un factor R y del análisis de la articulación plástica serán 
+menores que los de un análisis elástico. Sin embargo, en el 
+caso de columnas arquitectónicamente sobredimensionadas, 
+las fuerzas del análisis de la articulación inelástica pueden 
+exceder las fuerzas elásticas caso en el cual pueden usarse las 
+fuerzas elásticas para esa columna, pórtico, las conexiones y 
+las cimentaciones. 
+ 
+3.10.9.4.2 — Fuerzas de Diseño Modificadas — Las 
+fuerzas de diseño modificadas deben determinarse como 
+se especifica en 3.10.9.3, excepto que el factor R de las 
+cimentaciones debe ser la unidad (1.0). 
+ 
+C3.10.9.4.2 — El daño aceptable se restringe a articulaciones 
+inelásticas en las columnas. Por lo tanto, las cimentaciones 
+deberían permanecer en el intervalo elástico. Por ende, el 
+factor R debe ser igual a l.0. 
+ 
+3.10.9.4.3 — Fuerzas Inelásticas en la articulación 
+plástica 
+ 
+ 
+3.10.9.4.3a — Generalidades — Cuando se recurra a 
+articulaciones plásticas como base del diseño sísmico, las 
+fuerzas que resulten de la articulación plástica en la parte 
+superior y/o en la parte inferior de la columna deben 
+calcularse después de que se haya realizado el diseño 
+preliminar de las columnas utilizando como cargas 
+sísmicas las fuerzas de diseño modificadas especificadas 
+en 3.10.9.4.2. Las fuerzas resultantes de la articulación 
+plástica deben usarse entonces para determinar las 
+fuerzas de diseño para la mayoría de los componentes 
+identificados aquí. El procedimiento para calcular estas 
+fuerzas resultantes para apoyos de una sola columna o 
+pilas y pórticos con dos o más columnas debe ser el que 
+se especifica a continuación. 
+ 
+Debe comprobarse que las articulaciones plásticas se 
+forman antes que cualquier otra falla debido a sobrecarga 
+o inestabilidad en la estructura y/o en la cimentación. 
+Deben permitirse articulaciones inelásticas solamente en 
+los lugares de las columnas que puedan ser fácilmente 
+inspeccionados y/o reparados. Debe determinarse la 
+resistencia a flexión 
+de los componentes de la 
+subestructura de acuerdo con las disposiciones de las 
+Secciones 5 y 6. 
+ 
+Debe 
+diseñarse 
+también 
+los 
+componentes 
+de 
+la 
+superestructura y de la subestructura y sus conexiones 
+con las columnas para que resistan la fuerza cortante 
+horizontal de la columna determinada con la resistencia a 
+flexión inelástica de la columna usando los factores de 
+resistencia especificados aquí. 
+ 
+Estas fuerzas cortantes resultantes de la articulación 
+plástica, pueden tomarse como la fuerza sísmica máxima 
+C3.10.9.4.3a — En virtud del Artículo 3.10.9.4.2, se 
+especifican fuerzas de diseño alternas conservadoras si no se 
+recurre a la articulación plástica como base para el diseño 
+sísmico. 
+ 
+En la mayoría de los casos, la fuerza máxima en la 
+cimentación está limitada por la fuerza horizontal máxima que 
+la columna es capaz de desarrollar. En estas circunstancias, el 
+uso de una fuerza menor, menor que la especificada en el 
+Artículo 3.10.9.4.2, se justifica y debería resultar en un diseño 
+de cimentación más económico. 
+ 
+Ver también el Apéndice B3. 
+ 
+
+=== PDF PAGE 66 ===
+                                                      SECCIÓN 3  
+ 3-62 
+ 
+que el puente es capaz de desarrollar. 
+ 
+3.10.9.4.3b — Columnas y pilas solas — Las fuerzas 
+para los dos ejes principales de la columna deben 
+determinarse en la dirección débil de la pila o del pórtico 
+así: 
+ 
+ 
+Paso 1 — Se determina la sobre-resistencia a 
+momento de la columna. Se usa un factor de 
+resistencia,  de 1.3 para columnas de concreto 
+reforzado y de 1.25 para columnas de acero 
+estructural. 
+Para 
+ambos 
+materiales, 
+debe 
+determinarse la carga axial aplicada a la columna 
+usando la Combinación de Carga de Evento Extremo 
+1, con la carga elástica axial máxima en la columna 
+obtenida de las fuerzas sísmicas determinadas de 
+acuerdo con 3.10.8 tomadas como EQ . 
+ 
+ 
+Paso 
+2 
+— 
+Se 
+calcula 
+la 
+fuerza 
+cortante 
+correspondiente usando el momento correspondiente 
+a la sobre-resistencia de la columna. Para columnas 
+con ensanches en su parte superior [flared columns], 
+estos cálculos deben realizarse usando la sobre-
+resistencia arriba y abajo del ensanche en conjunto 
+con la altura apropiada de la columna. Si la 
+cimentación de la columna está significativamente por 
+debajo del nivel del terreno, debe considerarse la 
+posibilidad de que la articulación plástica se forme por 
+encima de la cimentación. Si esto puede ocurrir, la 
+longitud de la columna entre rótulas plásticas debe 
+usarse para calcular la fuerza cortante de la columna. 
+ 
+Las fuerzas que corresponden a la articulación de una 
+sola columna son: 
+ 
+ 
+Fuerzas axiales — Las determinadas usando la 
+Combinación de Carga de Evento Extremo 1, con la 
+carga sísmica axial máxima y la mínima no reducidas 
+de 3.10.8 tomadas como EQ . 
+ 
+Momentos — Los calculados en el Paso 1. 
+ 
+Fuerza cortante — La calculada en el Paso 2. 
+ 
+C3.10.9.4.3b — El uso de los factores 1.3 y 1.25 corresponde 
+al uso normal del factor de resistencia para concreto 
+reforzado. En este caso, proporciona un incremento en 
+resistencia, 
+s decir, sobreresistencia. Así, el término 
+"momento sobre-resistente" denota un factor de resistencia en 
+el léxico de estas Especificaciones. 
+ 
+3.10.9.4.3c — Pórticos con dos o más columnas — Las 
+fuerzas para pórticos con dos o más columnas deben 
+determinarse tanto en el plano del pórtico como 
+perpendicularmente a éste. Las fuerzas perpendiculares 
+al plano del pórtico deben determinarse como las de 
+columnas solas de 3.10.9.4.3b. Las fuerzas en el plano 
+del pórtico deben calcularse así: 
+ 
+ 
+Paso 1 — Se determina el momento de sobre-
+resistencia de las columnas. Se debe usar un factor 
+de resistencia, , de 1.3 para columnas de concreto 
+reforzado y de 1.25 para columnas de acero 
+estructural. Para ambos materiales la carga axial 
+inicial debería determinarse usando la Combinación 
+de Carga de Evento Extremo I con 
+0
+EQ 
+. 
+ 
+ 
+Paso 2 — Se calculan las fuerzas cortantes de las 
+columnas usando el momento de sobre-resistencia. 
+Se suman los cortantes de las columnas del pórtico 
+para determinar la fuerza máxima cortante del pórtico. 
+C3.10.9.4.3c — Véase el Artículo C3.10.9.4.3b. 
+ 
+
+=== PDF PAGE 67 ===
+ 
+SECCIÓN 3 
+3-63 
+ 
+Si existe un muro de altura parcial entre las columnas, 
+la altura efectiva de la columna debe tomarse desde 
+la parte superior del muro. Para columnas con 
+ensanches y para cimentaciones por debajo del nivel 
+del terreno, debe aplicarse las disposiciones de 
+3.10.9.4.3b. Para pórticos, debe usarse la longitud de 
+la pila por encima del nivel del terreno para calcular la 
+fuerza cortante. 
+ 
+ 
+Paso 3 — Se aplica la fuerza cortante del pórtico al 
+centro de masa de la superestructura sobre el pórtico 
+y se determinan las fuerzas axiales en las columnas 
+debidas a vuelco compatibles con los momentos de 
+sobre-resistencia que se desarrollen. 
+ 
+ 
+Paso 4 — Se determine momentos revisados de 
+sobre-resistencia de las columnas usando las fuerzas 
+axiales de columna como EQ en la Combinación de 
+Carga de Evento Extremo 1. Con los momentos 
+revisados de sobrerresistencia, se calculan las 
+fuerzas cortantes de las columnas y la fuerza máxima 
+cortante para el pórtico. Si la fuerza cortante máxima 
+del pórtico no está dentro de un intervalo del 10% del 
+valor determinado previamente, se usa esta fuerza 
+máxima de cortante del pórtico y se regresa al Paso 3. 
+ 
+Las fuerzas en las columnas individuales en el plano del 
+pórtico correspondientes a la articulación plástica deben 
+tomarse como: 
+ 
+ 
+Fuerzas Axiales — Las cargas máximas y mínimas 
+determinadas usando la Combinación de Carga de 
+Evento Extremo I, con la fuerza axial determinada de 
+la última iteración del Paso 3 tomadas como EQ y 
+consideradas positivas y negativas. 
+ 
+ 
+Momentos — Los momentos de sobre-resistencia de 
+las columnas correspondientes a la máxima carga 
+axial de compresión especificada anteriormente. 
+ 
+ 
+Fuerza cortante — La fuerza cortante correspondiente 
+al momento de sobre-resistencia de las columnas 
+especificados anteriormente, teniendo en cuenta las 
+disposiciones del Paso 2 anterior. 
+ 
+3.10.9.4.3d — Fuerzas de diseño de columnas y 
+pórticos — Las fuerzas de diseño para columnas y 
+pórticos son el conjunto compuesto consistentemente por 
+las menores fuerzas determinadas como se especifica en 
+3.10.9.4.l, aplicadas así: 
+ 
+ 
+Fuerzas Axiales — Las fuerzas de diseño máxima y 
+mínima determinadas usando la Combinación de 
+Carga del Evento Extremo 1 con los valores elásticos 
+de diseño determinados en 3.10.8 tomados como 
+EQ , o los valores correspondientes a la articulación 
+plástica de la columna tomados como EQ . 
+ 
+ 
+Momentos — Los momentos de diseño modificados 
+determinados para la Combinación de Carga del 
+Evento Extremo 1. 
+ 
+C3.10.9.4.3d — Las fuerzas axiales de diseño que controlan 
+el diseño a flexión de la columna y los requisitos de diseño de 
+cortante son la máxima o la mínima de las fuerzas de diseño 
+sin reducir o los valores correspondientes a la articulación 
+plástica de las columnas. En la mayoría de los casos, los 
+valores de carga axial y cortante correspondientes a la 
+articulación plástica de las columnas serán menores que las 
+fuerzas de diseño sin reducir. Las fuerzas de cortante de 
+diseño se especifican de tal manera que se minimice la 
+posibilidad de una falla de la columna por cortante. 
+ 
+Cuando se realice un análisis de articulación inelástica, estas 
+fuerzas de momento y cortante son las máximas fuerzas que 
+pueden desarrollarse y, por ende, no deben aplicarse las 
+combinaciones direccionales de carga del Artículo 3.10.8. 
+ 
+
+=== PDF PAGE 68 ===
+                                                      SECCIÓN 3  
+ 3-64 
+ 
+ 
+Fuerza cortante — La menor del valor elástico de 
+diseño determinado para Combinación de Carga del 
+Evento 
+Extremo 
+1 
+con 
+las 
+fuerzas 
+sísmicas 
+combinadas como se especifica en 3.10.8 y usando 
+un factor R igual a la unidad (1.0) para la columna, o 
+el valor correspondiente a la articulación plástica de la 
+columna. 
+ 
+3.10.9.4.3e — Fuerzas de Diseño de Pilares — Las 
+fuerzas de diseño deben ser las determinadas para la 
+Combinación de Carga del Evento Extremo 1, excepto 
+cuando la pila se diseñe como columna en su dirección 
+débil. Si la pila se diseña como una columna, las fuerzas 
+de diseño en la dirección débil deben ser las que se 
+especifican en 3.10.9.4.3d y deben aplicarse todos los 
+requisitos de diseño para columnas, como se especifica 
+en la Sección 5. Cuando se usen en la dirección débil las 
+fuerzas debidas a la articulación plástica, debe aplicarse 
+la combinación de fuerzas especificada en 3.10.8 para 
+determinar el momento elástico que entonces se reduce 
+con el factor apropiado de R . 
+ 
+C3.l0.9.4.3e — Las fuerzas de diseño de pilares especificadas 
+en el Artículo 3.10.9.4.3e se basan en la suposición que un 
+pilar tiene baja capacidad de ductilidad y nada de 
+redundancia. Como resultado, se usa un factor R bajo para 
+determinar las fuerzas de diseño reducidas, y s espera que sólo 
+ocurra una pequeña cantidad de deformación inelástica en la 
+respuesta de un pilar sometido a las fuerzas del sismo de 
+diseño. Si el pilar se diseña en su dirección débil como una 
+columna, entonces son aplicables las fuerzas de diseño, y con 
+mayor importancia los requisitos de diseño, del Artículo 
+3.10.9.4.3d y de la Sección 5. 
+ 
+3.10.9.4.3f — Fuerzas de Diseño de la Cimentación — 
+Las fuerzas de diseño para la cimentación incluyendo 
+zapatas, dados y pilotes pueden ser las fuerzas 
+determinadas para la Combinación de Carga de Evento 
+Extremo 1, con las cargas sísmicas combinadas como se 
+especifica en 3.10.8, o las fuerzas en la base de las 
+columnas correspondientes a la articulación plástica como 
+se determina en 3.10.8. 
+ 
+Cuando las columnas de un pórtico tienen una 
+cimentación compartida, puede usarse para el diseño de 
+la cimentación en el plano del pórtico, la distribución final 
+de fuerzas en la base de las columnas del Paso 4 de 
+3.10.9.4.3c. Esta distribución de fuerzas produce fuerzas 
+cortantes y momentos menores en la cimentación porque 
+una columna exterior puede estar en tracción y la otra en 
+compresión debido al momento sísmico de vuelco. Esto 
+incrementa efectivamente las fuerzas últimas de momento 
+y cortante en una columna y las reduce en la otra. 
+ 
+C3.l0.9.4.3f — Las fuerzas especificadas de diseño de 
+cimentaciones son consistentes con la filosofía de diseño de 
+minimizar el daño que no sería fácilmente detectable. Las 
+fuerzas de diseño recomendadas son las fuerzas máximas que 
+puede transmitirse a la cimentación por la articulación plástica 
+de la columna. Las fuerzas alternas de diseño son las fuerzas 
+elásticas de diseño. Debería notarse que éstas pueden ser 
+considerablemente mayores que las fuerzas recomendadas de 
+diseño, aunque cuando el diseño de la columna es controlado 
+por consideraciones arquitectónicas, las fuerzas alternas de 
+diseño pueden ser menores que las fuerzas que resultan de la 
+articulación plástica. 
+ 
+Véase también el segundo párrafo de C3.10.9.4.3d. 
+ 
+3.10.9.5 — Elementos restrictivos longitudinales — La 
+fricción no debe considerarse como un elemento 
+restrictivo efectivo. 
+ 
+Los elementos restrictivos deben diseñarse para una 
+fuerza calculada como el coeficiente de aceleración, 
+S
+A , 
+como se especifica en la Ec. 3.10.4.2-2, multiplicada por 
+la carga permanente de la más liviana de las luces o las 
+partes adyacentes de la estructura. 
+ 
+Si el elemento restrictivo está en un punto en el que el 
+diseño 
+permite 
+desplazamientos 
+relativos 
+de 
+las 
+secciones de la superestructura durante movimientos 
+sísmicos, el elemento restrictivo debe tener holgura 
+suficiente de manera que no inicie a actuar hasta que no 
+se exceda el desplazamiento de diseño. 
+ 
+Donde deba proveerse un elemento restrictivo en 
+columnas o pilas, el elemento restrictivo puede unirse a la 
+columna o a la pila en lugar de conectarlo a la luz 
+adyacente interconectada. 
+ 
+ 
+
+=== PDF PAGE 69 ===
+ 
+SECCIÓN 3 
+3-65 
+ 
+En lugar de elementos restrictivos, pueden usarse 
+amortiguadores (Unidades de Transmisión de Impacto – 
+STU) diseñados para la fuerza elástica calculada en 4.7 o 
+la fuerza máxima generada por las articulaciones plásticas 
+de la subestructura como se especifica en 3.10.7.1. 
+ 
+3.10.9.6 — Dispositivos de sujeción — En las Zonas 
+Sísmicas 2, 3, y 4 deben proporcionarse dispositivos de 
+sujeción en apoyos y articulaciones en estructuras 
+continuas donde las fuerzas sísmicas verticales debidas a 
+la carga sísmica longitudinal se oponen y exceden el 50 
+por ciento, pero es menor que el 100 por ciento, de la 
+reacción debida a carga permanente. En este caso, la 
+fuerza de levantamiento neta para el diseño del 
+dispositivo de sujeción debe ser el 10 por ciento de la 
+reacción debida a las cargas permanentes que se 
+ejercerían si la luz fuera simplemente apoyada. 
+ 
+Si 
+las 
+fuerzas 
+sísmicas 
+verticales 
+resultan 
+en 
+levantamiento neto, el dispositivo de sujeción debe 
+diseñarse para resistir la mayor de: 
+ 
+ 
+120 por ciento de la diferencia entre la fuerza sísmica 
+vertical 
+y 
+la 
+reacción 
+debida 
+a 
+las 
+cargas 
+permanentes, o 
+ 
+Diez por ciento de la reacción debida a las cargas 
+permanentes. 
+ 
+ 
+3.10.10 — Requisitos para puentes temporales y 
+construcción por etapas — Cualquier puente o puente 
+parcialmente construido que se espera sea temporal por 
+más de 5 años debe diseñarse usando los requisitos de 
+estructuras 
+permanentes 
+y 
+no 
+deben 
+usarse 
+las 
+disposiciones de esta Sección. 
+ 
+El requisito de que un sismo no debe causar colapso total 
+o parcial del puente, como se expresa en 3.10.1, debe 
+aplicarse a puentes temporales que carguen tráfico. 
+También debe aplicarse a aquellos puentes que se 
+construyen por etapas y que se espera lleven tráfico y/o 
+estar localizados por encima de rutas que llevan tráfico. El 
+coeficiente elástico de respuesta sísmica y el coeficiente 
+de aceleración del terreno dado en 3.10.4.2 pueden 
+reducirse por un factor no mayor de 2 para calcular las 
+fuerzas y desplazamientos elásticos de los componentes. 
+Los coeficientes de respuesta y aceleración para los sitios 
+de construcción que están cerca de fallas activas deben 
+someterse a estudios especiales. Los factores de 
+modificación de respuesta dados en 3.10.7 pueden 
+incrementarse por una factor no mayor de 1.5 para 
+calcular las fuerzas de diseño. Este factor no debe 
+aplicarse a las conexiones definidas en la Tabla 3.10.7.1-
+2. 
+ 
+Deben aplicarse las disposiciones de 4.7.4.4 acerca de la 
+longitud mínima de apoyo a todos los puentes temporales 
+y a todas las construcciones por etapas. 
+ 
+C3.10.10 — La opción de usar un coeficiente reducido de 
+respuesta y un coeficiente reducido de aceleración del terreno 
+refleja el periodo limitado de exposición de un puente 
+temporal. 
+ 
+ 
+
+=== PDF PAGE 70 ===
+ 
+SECCIÓN 3 
+3-66 
+ 
+3.11 — PRESIÓN DEL SUELO: EH , ES , LS y 
+DD 
+ 
+ 
+3.11.1 — General — La presión del suelo se debe 
+considerar en función de: 
+ 
+ 
+Tipo y peso unitario del suelo, 
+ 
+Contenido de humedad, 
+ 
+Características de fluencia lenta del suelo, 
+ 
+Grado de compactación, 
+ 
+Localización del nivel freático, 
+ 
+Interacción suelo-estructura, 
+ 
+Cantidad de sobrecarga, 
+ 
+Efectos sísmicos, 
+ 
+Ángulo de la pendiente, e 
+ 
+Inclinación del muro. 
+ 
+No se deberá usar limo y arcilla magra para rellenos a 
+menos que se sigan procedimientos aceptables y se 
+incorporen en los documentos de construcción medidas 
+de control que adviertan de su presencia. Se debe tener 
+en cuenta el desarrollo de presión de poros dentro de la 
+masa de suelo de acuerdo con el Artículo 3.11.3. Se 
+deben proporcionar disposiciones adecuadas de drenaje 
+para prevenir que se desarrollen fuerzas hidrostáticas y 
+de filtración detrás del muro de acuerdo con las 
+provisiones de la Sección 11. No debe usarse en ningún 
+caso arcilla de alta plasticidad como relleno. 
+ 
+C3.11.1 — Los muros que puedan tolerar poco o ningún 
+movimiento se deberían diseñar para una presión de tierra en 
+reposo. Los muros que pueden alejarse de la masa del suelo se 
+deberían diseñar para presiones entre la condición activa y la 
+condición en reposo, dependiendo de la magnitud de los 
+movimientos tolerables. El movimiento requerido para 
+alcanzar la presión activa mínima o la máxima presión pasiva 
+es función de la altura del muro y del tipo de suelo. En la 
+Tabla C3.11.1-1 se presenta algunos valores típicos de estos 
+movimientos movilizadores, con relación a la altura del muro, 
+donde: 
+ 
+ 
+= 
+movimiento de la parte superior del muro para 
+alcanzar la presión mínima activa o la máxima 
+pasiva por medio de inclinación o traslación lateral 
+(m)  
+H  =  altura del muro (m)  
+ 
+Tabla C3.11.1-1 — Valores aproximados de Movimientos 
+relativos Requeridos para Alcanzar Condiciones de 
+Presión Mínima Activa o Máxima Pasiva (Clough and 
+Duncan, 1991) 
+ 
+Tipo de Lleno 
+Valores de 
+H
+
+ 
+Activa 
+Pasiva 
+Arena densa  
+0.001 
+0.01 
+Arean medio densa  
+0.002 
+0.02 
+Arena suelta 
+0.004 
+0.04 
+Limo compactado  
+0.002 
+0.02 
+Arcilla magra compactada  
+0.010 
+0.05 
+Arcilla compactada de alta 
+plasticidad  
+0.010 
+0.05 
+ 
+La evaluación de las tensiones inducidas por suelos cohesivos 
+es altamente incierta debido a su sensibilidad a cambios 
+volumétricos y de humedad y al grado de saturación. Pueden 
+formarse grietas de tracción, que alteran considerablemente 
+las suposiciones para la estimación de la las tensiones. Se 
+aconseja precaución extrema en la determinación de las 
+presiones laterales del suelo suponiendo las condiciones más 
+desfavorables. Si es posible, se debería evitar usar suelos 
+cohesivos u otros suelos de grano fino como rellenos. 
+ 
+Para muros de contención de materiales cohesivos, se deben 
+tener en cuenta los efectos de la fluencia lenta del suelo al 
+estimar las presiones de diseño del suelo. La evaluación de la 
+fluencia lenta es compleja y requiere reproducir en el 
+laboratorio las condiciones de tensiones en el campo como se 
+discute en Mitchell (1976). 
+ 
+Los suelos cohesivos indicados en la Tabla C3.11.1-1 sufren 
+fluencia lenta continuamente bajo condiciones de tensiones 
+cercanas a la mínima activa o a la máxima pasiva, y las 
+presiones mostradas producen presiones activas o pasivas sólo 
+temporalmente. Si no hay más movimiento, las presiones 
+activas incrementan con el tiempo, aproximándose a las 
+presiones en reposo, y las presiones pasivas disminuyen con 
+el tiempo, aproximándose a valores del orden del 40 por 
+ciento del máximo valor de corto plazo. Una suposición 
+conservadora para tener en cuenta las incertidumbres sería 
