@@ -45,6 +45,7 @@ interface StationGroup {
   soil:    string | null
   latitude: number | null
   longitude: number | null
+  flatfileOnly: boolean   // true si todos los componentes son solo tabla CEER
   components: ComponentRow[]
 }
 interface RegionGroup {
@@ -87,8 +88,11 @@ function groupRecords(records: GMRecord[]): CampaignGroup[] {
       soil:       _str(md, 'soil_class'),
       latitude:   _num(md, 'latitude'),
       longitude:  _num(md, 'longitude'),
+      flatfileOnly: true,  // empieza true; se vuelve false si algún componente tiene señal
       components: [],
     }
+    const isFlatfileOnly = md.flatfile_only === true
+    if (!isFlatfileOnly) stg.flatfileOnly = false
     stg.components.push({
       record: r,
       component,
@@ -299,6 +303,14 @@ export default function GroundMotionListPage() {
         icon="seismograph"
         actions={
           <div className="flex items-center gap-2">
+            <Link
+              href="/ground-motion/map"
+              className="pl-cta-ghost"
+              title="Ver distribución geográfica de las estaciones en Colombia"
+            >
+              <span className="text-base leading-none">◉</span>
+              Vista mapa
+            </Link>
             {selectMode ? (
               <button
                 onClick={exitSelectMode}
@@ -570,9 +582,10 @@ function Chip({
 }
 
 const COMP_COLOR: Record<string, string> = {
-  NS: '#4f46e5',  // índigo
-  EW: '#059669',  // esmeralda
-  V:  '#64748b',  // gris
+  NS:     '#4f46e5',  // índigo
+  EW:     '#059669',  // esmeralda
+  V:      '#64748b',  // gris
+  ROTD50: '#22d3ee',  // cyan — espectro combinado CEER
 }
 
 function StationCard({
@@ -602,6 +615,14 @@ function StationCard({
               {station.soil}
             </span>
           )}
+          {station.flatfileOnly && (
+            <span
+              className="text-[10px] font-mono font-bold px-1.5 py-0.5 rounded border flex-shrink-0 uppercase tracking-wider border-cyan-400/40 bg-cyan-400/10 text-cyan-300"
+              title="Solo espectro tabulado CEER (Sa_RotD50) — señal de tiempo AT2 no publicada aún"
+            >
+              CEER
+            </span>
+          )}
         </div>
         {station.latitude != null && station.longitude != null && (
           <span className="text-[10px] font-mono text-[var(--muted)] flex-shrink-0">
@@ -615,14 +636,24 @@ function StationCard({
           const compLabel = cmp.component || '—'
           const color = COMP_COLOR[cmp.component] ?? '#94a3b8'
           const r = cmp.record
+          const md = r.metadata_json ?? {}
+          const isFlatfile = md.flatfile_only === true
           const dur = r.duration ? `${r.duration.toFixed(1)} s` : null
           const fs  = r.dt ? `${(1 / r.dt).toFixed(0)} Hz` : null
           const npts = r.n_samples?.toLocaleString() ?? null
+          // Para flatfile-only, mostramos métricas alternativas útiles del CEER.
+          const pgaCeer  = typeof md.ceer_pga_rotd50_g === 'number'
+            ? `PGA ${(md.ceer_pga_rotd50_g as number).toFixed(3)} g` : null
+          const rrupCeer = typeof md.ceer_rrup_km === 'number'
+            ? `R_rup ${(md.ceer_rrup_km as number).toFixed(0)} km` : null
+          const rightInfo = isFlatfile
+            ? [pgaCeer, rrupCeer].filter(Boolean).join(' · ')
+            : [dur, fs, npts].filter(Boolean).join(' · ')
           const isSelected = selectedIds.has(r.id)
           const badge = (
             <>
               <span
-                className="font-mono text-[11px] font-extrabold px-1.5 py-0.5 rounded flex-shrink-0 w-7 text-center border"
+                className="font-mono text-[11px] font-extrabold px-1.5 py-0.5 rounded flex-shrink-0 min-w-7 text-center border uppercase tracking-tight"
                 style={{
                   background: `${color}1f`,
                   color,
@@ -635,7 +666,7 @@ function StationCard({
                 {r.name}
               </span>
               <span className="text-[10px] text-[var(--text-muted)] font-mono ml-auto flex-shrink-0">
-                {[dur, fs, npts].filter(Boolean).join(' · ')}
+                {rightInfo}
               </span>
             </>
           )

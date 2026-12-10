@@ -62,7 +62,7 @@ export interface GMRecord {
   n_samples: number | null
   duration: number | null
   acc_unit_original: string | null
-  metadata_json: Record<string, string | number>
+  metadata_json: Record<string, string | number | boolean | number[][] | null>
   created_at: string
   updated_at?: string
   jobs?: GMJob[]

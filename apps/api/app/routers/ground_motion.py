@@ -85,13 +85,23 @@ def _load_record_data(record: GroundMotionRecord):
       2. Archivos .AT2 formato CEER (campañas locales, p.ej. Colombia
          10-ago-2026): `raw_data_path` queda None, el seed solo apunta
          a `source_file`; aquí los parseamos on-the-fly.
+      3. Flatfile-only (CEER v1.0 con Sa_RotD50 tabulado pero sin AT2
+         subido todavía): no hay señal de tiempo, no se puede procesar.
     """
+    md = record.metadata_json or {}
+    if md.get("flatfile_only"):
+        raise HTTPException(
+            409,
+            "Este registro solo tiene espectro tabulado CEER (Sa_RotD50, PGA, "
+            "PGV, Arias, Rrup, Soil_Class) — el repositorio ArtetaResearchGroup "
+            "aún no publica la señal de tiempo AT2 para esta estación.",
+        )
+
     # Camino normal (registros importados por el usuario)
     if record.raw_data_path and os.path.exists(record.raw_data_path):
         return load_record_auto(record.raw_data_path)
 
     # Camino alterno: .AT2 CEER (catálogo local) — parseo lazy
-    md = record.metadata_json or {}
     if (
         record.source_file
         and os.path.exists(record.source_file)

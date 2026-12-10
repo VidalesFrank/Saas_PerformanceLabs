@@ -37,6 +37,9 @@ const TABS: { id: Tab; label: string; icon: string }[] = [
   { id: 'inelastic',  label: 'Inelástico',          icon: '⤴' },
 ]
 
+// Tabs disponibles para registros sin señal AT2 (solo tabla CEER).
+const FLATFILE_ONLY_TABS: Tab[] = ['overview']
+
 export default function GroundMotionDetailPage() {
   useRequireAuth()
   const params = useParams()
@@ -93,16 +96,21 @@ export default function GroundMotionDetailPage() {
     getRecord(id).then(setRecord).catch(e => setError(e.message))
   }, [id])
 
+  const isFlatfileOnly = Boolean(record?.metadata_json?.flatfile_only)
+  const visibleTabs = isFlatfileOnly
+    ? TABS.filter(t => FLATFILE_ONLY_TABS.includes(t.id))
+    : TABS
+
   // ── Cargar datos por pestaña ──────────────────────────────────────────────
 
   useEffect(() => {
-    if (!record || !plotlyReady) return
+    if (!record || !plotlyReady || isFlatfileOnly) return
 
     if (tab === 'timeseries' && !tsData) loadTimeseries()
     if (tab === 'intensity'  && !imData) loadIntensity()
     if (tab === 'frequency'  && !fftData) loadFFT()
     // El espectro se carga por botón (lazy)
-  }, [tab, record, plotlyReady])
+  }, [tab, record, plotlyReady, isFlatfileOnly])
 
   const setLoading = (key: string, v: boolean) =>
     setIsLoading(prev => ({ ...prev, [key]: v }))
@@ -167,19 +175,38 @@ export default function GroundMotionDetailPage() {
             <div className="px-4 py-4 border-b border-[var(--border)]">
               <p className="text-xs text-[var(--muted)] mb-0.5">Registro</p>
               <p className="text-sm font-semibold leading-tight truncate">{record!.name}</p>
-              <p className="text-xs text-[var(--muted)] mt-1 truncate">{record!.source_file}</p>
+              <p className="text-xs text-[var(--muted)] mt-1 truncate">
+                {record!.source_file ?? 'Flatfile tabulado CEER'}
+              </p>
             </div>
 
-            {/* Estadísticas rápidas */}
-            <div className="px-4 py-3 border-b border-[var(--border)] flex flex-col gap-1.5">
-              <SidebarStat label="Δt" value={record!.dt ? record!.dt.toFixed(5) + ' s' : '—'} />
-              <SidebarStat label="Muestras" value={record!.n_samples?.toLocaleString() ?? '—'} />
-              <SidebarStat label="Duración" value={record!.duration ? record!.duration.toFixed(2) + ' s' : '—'} />
-              <SidebarStat label="fs" value={record!.dt ? (1 / record!.dt).toFixed(1) + ' Hz' : '—'} />
-              <SidebarStat label="Nyquist" value={record!.dt ? (0.5 / record!.dt).toFixed(1) + ' Hz' : '—'} />
-              <SidebarStat label="Unidad" value={record!.acc_unit_original ?? '—'} />
-              {pga_g_str !== '—' && <SidebarStat label="PGA" value={pga_g_str} accent />}
-            </div>
+            {/* Estadísticas rápidas — para flatfile-only muestro las del CEER */}
+            {isFlatfileOnly ? (() => {
+              const md = record!.metadata_json ?? {}
+              const fmt = (k: string, d: number, u: string) =>
+                typeof md[k] === 'number' ? (md[k] as number).toFixed(d) + ' ' + u : '—'
+              return (
+                <div className="px-4 py-3 border-b border-[var(--border)] flex flex-col gap-1.5">
+                  <SidebarStat label="PGA" value={fmt('ceer_pga_rotd50_g', 4, 'g')} accent />
+                  <SidebarStat label="PGV"   value={fmt('ceer_pgv_cm_s',  2, 'cm/s')} />
+                  <SidebarStat label="Arias" value={fmt('ceer_arias_m_s', 3, 'm/s')} />
+                  <SidebarStat label="R_rup" value={fmt('ceer_rrup_km',   1, 'km')} />
+                  <SidebarStat label="R_hyp" value={fmt('ceer_rhyp_km',   1, 'km')} />
+                  <SidebarStat label="R_epi" value={fmt('ceer_repi_km',   1, 'km')} />
+                  <SidebarStat label="Suelo" value={String(md.ceer_soil_class ?? md.soil_class ?? '—')} />
+                </div>
+              )
+            })() : (
+              <div className="px-4 py-3 border-b border-[var(--border)] flex flex-col gap-1.5">
+                <SidebarStat label="Δt" value={record!.dt ? record!.dt.toFixed(5) + ' s' : '—'} />
+                <SidebarStat label="Muestras" value={record!.n_samples?.toLocaleString() ?? '—'} />
+                <SidebarStat label="Duración" value={record!.duration ? record!.duration.toFixed(2) + ' s' : '—'} />
+                <SidebarStat label="fs" value={record!.dt ? (1 / record!.dt).toFixed(1) + ' Hz' : '—'} />
+                <SidebarStat label="Nyquist" value={record!.dt ? (0.5 / record!.dt).toFixed(1) + ' Hz' : '—'} />
+                <SidebarStat label="Unidad" value={record!.acc_unit_original ?? '—'} />
+                {pga_g_str !== '—' && <SidebarStat label="PGA" value={pga_g_str} accent />}
+              </div>
+            )}
 
             {/* Descarga de reporte completo */}
             <div className="px-4 py-3 border-b border-[var(--border)]">
@@ -203,19 +230,28 @@ export default function GroundMotionDetailPage() {
 
             {/* Navegación */}
             <nav className="flex-1 px-2 py-2">
-              {TABS.map(t => (
-                <button
-                  key={t.id}
-                  onClick={() => setTab(t.id)}
-                  className={`w-full flex items-center gap-3 px-3 py-2.5 rounded-lg text-sm mb-0.5 transition-colors text-left
-                    ${tab === t.id
-                      ? 'bg-[var(--accent)]/10 text-[var(--accent)] font-medium'
-                      : 'text-[var(--muted)] hover:text-[var(--foreground)] hover:bg-[var(--surface-alt)]'}`}
-                >
-                  <span className="text-base w-5 text-center">{t.icon}</span>
-                  {t.label}
-                </button>
-              ))}
+              {TABS.map(t => {
+                const disabled = isFlatfileOnly && !FLATFILE_ONLY_TABS.includes(t.id)
+                return (
+                  <button
+                    key={t.id}
+                    onClick={() => !disabled && setTab(t.id)}
+                    disabled={disabled}
+                    title={disabled
+                      ? 'Solo tabla CEER — señal de tiempo AT2 no disponible aún'
+                      : undefined}
+                    className={`w-full flex items-center gap-3 px-3 py-2.5 rounded-lg text-sm mb-0.5 transition-colors text-left
+                      ${disabled
+                        ? 'text-[var(--muted)]/40 cursor-not-allowed'
+                        : tab === t.id
+                        ? 'bg-[var(--accent)]/10 text-[var(--accent)] font-medium'
+                        : 'text-[var(--muted)] hover:text-[var(--foreground)] hover:bg-[var(--surface-alt)]'}`}
+                  >
+                    <span className="text-base w-5 text-center">{t.icon}</span>
+                    {t.label}
+                  </button>
+                )
+              })}
             </nav>
 
             {/* Metadatos */}
@@ -241,12 +277,31 @@ export default function GroundMotionDetailPage() {
             {tab === 'overview' && (
               <div className="flex flex-col gap-6 max-w-3xl">
                 <div>
-                  <h2 className="text-xl font-bold">{record!.name}</h2>
-                  <p className="text-sm text-[var(--muted)] mt-1">{record!.source_file}</p>
+                  <div className="flex items-center gap-3 flex-wrap">
+                    <h2 className="text-xl font-bold">{record!.name}</h2>
+                    {isFlatfileOnly && (
+                      <span className="text-[10px] font-mono font-bold px-2 py-1 rounded border uppercase tracking-wider
+                                       border-cyan-400/40 bg-cyan-400/10 text-cyan-300">
+                        CEER · RotD50
+                      </span>
+                    )}
+                  </div>
+                  <p className="text-sm text-[var(--muted)] mt-1">
+                    {record!.source_file ?? 'Flatfile tabulado CEER — sin señal de tiempo'}
+                  </p>
                 </div>
 
-                {/* KPIs rápidos */}
-                <div className="grid grid-cols-2 md:grid-cols-4 gap-3">
+                {isFlatfileOnly && (
+                  <div className="pl-glass rounded-xl border-l-2 border-l-cyan-400/60 border border-[var(--panel-muted)]/40 px-4 py-3 text-xs text-[var(--text-muted)] leading-relaxed">
+                    Flatfile CEER v1.0 del Sismo San José del Palmar (10-ago-2026). Sa_RotD50 + IMs tabulados;
+                    el AT2 por componente (EW/NS) no está publicado aún en el repositorio ArtetaResearchGroup.
+                  </div>
+                )}
+
+                {isFlatfileOnly && <FlatfileCEERPanel record={record!} plotlyReady={plotlyReady} />}
+
+                {/* KPIs rápidos — solo registros con señal */}
+                {!isFlatfileOnly && <div className="grid grid-cols-2 md:grid-cols-4 gap-3">
                   {[
                     { label: 'Muestras',  value: record!.n_samples?.toLocaleString() ?? '—', unit: 'pts' },
                     { label: 'Δt',        value: record!.dt?.toFixed(5) ?? '—',              unit: 's'   },
@@ -259,10 +314,10 @@ export default function GroundMotionDetailPage() {
                       <div className="text-xs text-[var(--muted)]">{k.unit}</div>
                     </div>
                   ))}
-                </div>
+                </div>}
 
-                {/* Guía de flujo */}
-                <div className="bg-[var(--surface-alt)] rounded-xl p-5">
+                {/* Guía de flujo — solo registros con señal */}
+                {!isFlatfileOnly && <div className="bg-[var(--surface-alt)] rounded-xl p-5">
                   <p className="text-sm font-semibold mb-3">Flujo de trabajo sugerido</p>
                   <ol className="flex flex-col gap-2">
                     {[
@@ -284,7 +339,7 @@ export default function GroundMotionDetailPage() {
                       </li>
                     ))}
                   </ol>
-                </div>
+                </div>}
 
                 {/* Info del registro */}
                 <div className="text-xs text-[var(--muted)] grid grid-cols-2 gap-2">
@@ -390,6 +445,117 @@ export default function GroundMotionDetailPage() {
         </div>
       </div>
     </>
+  )
+}
+
+function FlatfileCEERPanel({ record, plotlyReady }: { record: GMRecord; plotlyReady: boolean }) {
+  const md = record.metadata_json ?? {}
+  const sa = (md.ceer_sa_rotd50 as number[][] | undefined) ?? []
+  const plotRef = useRef<HTMLDivElement>(null)
+
+  useEffect(() => {
+    if (!plotlyReady || !plotRef.current || sa.length === 0) return
+    const Plotly = (window as unknown as { Plotly: { newPlot: (...a: unknown[]) => unknown } }).Plotly
+    // Colores derivados del tema (CSS vars) — Plotly necesita color literal.
+    const styles = getComputedStyle(document.documentElement)
+    const textMuted = (styles.getPropertyValue('--text-muted') || '#94a3b8').trim()
+    const borderCol = (styles.getPropertyValue('--border')     || '#cbd5e133').trim()
+    const CYAN = '#22d3ee'   // mismo cyan de los Chips/sel. del listado
+    Plotly.newPlot(
+      plotRef.current,
+      [{
+        x: sa.map(p => p[0]),
+        y: sa.map(p => p[1]),
+        type: 'scatter',
+        mode: 'lines+markers',
+        line: { color: CYAN, width: 2.5, shape: 'spline' },
+        marker: { color: CYAN, size: 6, line: { color: '#0e7490', width: 1 } },
+        fill: 'tozeroy',
+        fillcolor: 'rgba(34,211,238,0.08)',
+        name: 'Sa_RotD50 (CEER)',
+        hovertemplate: 'T = %{x:.3f} s<br>Sa = %{y:.4f} g<extra></extra>',
+      }],
+      {
+        xaxis: {
+          title: { text: 'Periodo T [s]', font: { size: 12, color: textMuted } },
+          type:  'log',
+          range: [Math.log10(0.02), 1.1],
+          gridcolor: borderCol,
+          zerolinecolor: borderCol,
+          tickfont: { color: textMuted, size: 11 },
+        },
+        yaxis: {
+          title: { text: 'Sa_RotD50 [g]', font: { size: 12, color: textMuted } },
+          gridcolor: borderCol,
+          zerolinecolor: borderCol,
+          tickfont: { color: textMuted, size: 11 },
+        },
+        margin: { l: 60, r: 20, t: 10, b: 50 },
+        paper_bgcolor: 'rgba(0,0,0,0)',
+        plot_bgcolor:  'rgba(0,0,0,0)',
+        font: { color: textMuted, size: 11, family: 'ui-monospace, SFMono-Regular, monospace' },
+        showlegend: false,
+      },
+      { displayModeBar: false, responsive: true },
+    )
+  }, [plotlyReady, sa])
+
+  const kpis = [
+    { label: 'PGA_RotD50', value: md.ceer_pga_rotd50_g as number | undefined, fmt: (v: number) => v.toFixed(4), unit: 'g' },
+    { label: 'PGV',        value: md.ceer_pgv_cm_s    as number | undefined, fmt: (v: number) => v.toFixed(2), unit: 'cm/s' },
+    { label: 'Arias',      value: md.ceer_arias_m_s   as number | undefined, fmt: (v: number) => v.toFixed(4), unit: 'm/s' },
+    { label: 'R_rup',      value: md.ceer_rrup_km     as number | undefined, fmt: (v: number) => v.toFixed(1), unit: 'km' },
+    { label: 'R_hyp',      value: md.ceer_rhyp_km     as number | undefined, fmt: (v: number) => v.toFixed(1), unit: 'km' },
+    { label: 'R_epi',      value: md.ceer_repi_km     as number | undefined, fmt: (v: number) => v.toFixed(1), unit: 'km' },
+  ]
+  return (
+    <div className="flex flex-col gap-4">
+      <div className="grid grid-cols-2 md:grid-cols-3 gap-3">
+        {kpis.map(k => (
+          <div key={k.label}
+            className="pl-glass rounded-xl px-4 py-3 border border-[var(--panel-muted)]/40">
+            <div className="text-xs text-[var(--text-muted)] uppercase tracking-wider font-semibold">{k.label}</div>
+            <div className="text-xl font-bold font-mono mt-1 text-[var(--text)]">
+              {typeof k.value === 'number' ? k.fmt(k.value) : '—'}
+            </div>
+            <div className="text-xs text-[var(--text-muted)] font-mono">{k.unit}</div>
+          </div>
+        ))}
+      </div>
+
+      {sa.length > 0 && (
+        <div className="pl-glass rounded-xl p-4 border border-[var(--panel-muted)]/40">
+          <div className="flex items-baseline justify-between mb-3">
+            <p className="text-sm font-semibold text-[var(--text)]">Espectro Sa_RotD50 tabulado</p>
+            <span className="text-[10px] font-mono text-[var(--text-muted)] uppercase tracking-wider">
+              CEER · {sa.length} periodos
+            </span>
+          </div>
+          <div ref={plotRef} style={{ width: '100%', height: 320 }} />
+          <details className="mt-3">
+            <summary className="text-xs text-[var(--text-muted)] cursor-pointer hover:text-[var(--text)] font-mono">
+              Ver tabla ({sa.length} periodos)
+            </summary>
+            <table className="mt-2 text-xs font-mono w-full">
+              <thead>
+                <tr className="text-[var(--text-muted)] border-b border-[var(--border)] uppercase tracking-wider">
+                  <th className="py-1 text-left font-semibold">T [s]</th>
+                  <th className="py-1 text-right font-semibold">Sa_RotD50 [g]</th>
+                </tr>
+              </thead>
+              <tbody>
+                {sa.map(([T, saVal]) => (
+                  <tr key={T} className="border-b border-[var(--border)]/40">
+                    <td className="py-0.5 text-[var(--text)]">{T.toFixed(3)}</td>
+                    <td className="py-0.5 text-right text-[var(--text)]">{saVal.toFixed(6)}</td>
+                  </tr>
+                ))}
+              </tbody>
+            </table>
+          </details>
+        </div>
+      )}
+    </div>
   )
 }
 
