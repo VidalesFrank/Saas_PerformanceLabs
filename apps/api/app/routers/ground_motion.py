@@ -24,7 +24,7 @@ import re
 import traceback
 from datetime import datetime, timezone
 from pathlib import Path
-from typing import Any
+from typing import Any, Literal
 
 from fastapi import APIRouter, Body, Depends, File, Form, HTTPException, UploadFile
 from fastapi.responses import StreamingResponse
@@ -36,6 +36,9 @@ from app.config import settings
 from app.db import get_db
 from app.models import GMJob, GMJobStatus, GroundMotionRecord, User
 
+from app.engine.ground_motion.io.batch_export import (
+    ExportItem, SignalTable, build_txt, build_xlsx,
+)
 from app.engine.ground_motion.io.detector import detect_structure
 from app.engine.ground_motion.io.parser import (
     ColumnMapping,
@@ -1285,6 +1288,113 @@ def export_full_report_endpoint(
         io.BytesIO(xlsx),
         media_type="application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
         headers={"Content-Disposition": f'attachment; filename="{filename}"'},
+    )
+
+
+# ── Endpoint: exportar varios registros (Excel / TXT) ────────────────────────
+
+# La señal pesa ~100 000 filas por registro; el RotD50 solo 21.
+_MAX_EXPORT_RECORDS = 500
+_MAX_EXPORT_SIGNALS = 20
+
+
+class BatchExportRequest(BaseModel):
+    record_ids: list[str] = Field(..., min_length=1, max_length=_MAX_EXPORT_RECORDS)
+    format: Literal["xlsx", "txt"] = "xlsx"
+    include_rotd50: bool = True
+    include_signal: bool = False
+
+
+def _export_signal(record: GroundMotionRecord):
+    """Señal del registro como tabla exportable, o el motivo por el que no hay."""
+    try:
+        gm = _load_record_data(record)
+    except HTTPException as exc:
+        return None, str(exc.detail)
+    columns = []
+    for ch in gm.acceleration_components():
+        tag = f"_{ch.component}" if ch.component else ""
+        if (ch.original_unit or "").lower() == "counts":
+            # Sin calibrar: dividir por g daría una aceleración falsa.
+            columns.append((f"acc{tag} (counts)", np.asarray(ch.effective_values_si(), dtype=float)))
+        else:
+            columns.append((f"acc{tag} (g)", np.asarray(ch.effective_values_si(), dtype=float) / _G))
+    if not columns:
+        return None, "El registro no tiene canal de aceleración."
+    return SignalTable(dt=float(gm.dt), columns=columns), None
+
+
+def _export_item(record: GroundMotionRecord) -> ExportItem:
+    md = record.metadata_json or {}
+
+    def first(*keys: str):
+        return next((md[k] for k in keys if md.get(k) not in (None, "")), None)
+
+    info = {
+        "name":         record.name,
+        "station":      first("station"),
+        "station_ceer": first("station_code_ceer"),
+        "component":    first("component"),
+        "region":       first("region"),
+        "campaign":     first("campaign_label", "campaign"),
+        "event_date":   first("event_date"),
+        "soil":         first("soil_class", "ceer_soil_class"),
+        "latitude":     first("ceer_latitude", "latitude"),
+        "longitude":    first("ceer_longitude", "longitude"),
+        "repi_km":      first("ceer_repi_km"),
+        "rhyp_km":      first("ceer_rhyp_km"),
+        "rrup_km":      first("ceer_rrup_km"),
+        "pga_rotd50_g": first("ceer_pga_rotd50_g"),
+        "pgv_cm_s":     first("ceer_pgv_cm_s"),
+        "arias_m_s":    first("ceer_arias_m_s"),
+        "dt":           record.dt,
+        "n_samples":    record.n_samples,
+        "duration":     record.duration,
+        "source_file":  re.split(r"[\\/]", record.source_file)[-1] if record.source_file else None,
+    }
+    # Metadata de importaciones manuales puede traer cualquier tipo JSON.
+    info = {k: v if v is None or isinstance(v, (str, int, float)) else str(v) for k, v in info.items()}
+    rotd50 = [(float(t), float(sa)) for t, sa in (md.get("ceer_sa_rotd50") or [])]
+    return ExportItem(info=info, rotd50=rotd50, load_signal=lambda: _export_signal(record))
+
+
+@router.post("/records/export-batch")
+def export_batch_endpoint(
+    req: BatchExportRequest,
+    db: Session = Depends(get_db),
+    current_user: User = Depends(get_current_user),
+):
+    """Exporta los registros seleccionados, en el orden recibido.
+
+    xlsx → un libro con Resumen, comparativo RotD50 y una hoja por registro.
+    txt  → un archivo por registro; varios se entregan en un ZIP.
+    """
+    if not (req.include_rotd50 or req.include_signal):
+        raise HTTPException(422, "Elige al menos un contenido: RotD50 o señal.")
+    ids = list(dict.fromkeys(req.record_ids))
+    if req.include_signal and len(ids) > _MAX_EXPORT_SIGNALS:
+        raise HTTPException(
+            422, f"Con la señal de tiempo se pueden exportar máximo {_MAX_EXPORT_SIGNALS} registros a la vez.",
+        )
+    found = {r.id: r for r in db.query(GroundMotionRecord).filter(GroundMotionRecord.id.in_(ids)).all()}
+    if len(found) != len(ids):
+        raise HTTPException(404, "Algunos registros seleccionados ya no existen. Recarga la lista.")
+    items = [_export_item(found[i]) for i in ids]
+
+    if req.format == "xlsx":
+        data, ext = build_xlsx(items, req.include_rotd50, req.include_signal), "xlsx"
+    else:
+        data, ext = build_txt(items, req.include_rotd50, req.include_signal)
+    media = {
+        "xlsx": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+        "zip":  "application/zip",
+        "txt":  "text/plain; charset=utf-8",
+    }[ext]
+    stem = _safe_filename(items[0].name) if len(items) == 1 else f"registros_{len(items)}"
+    stamp = datetime.now(timezone.utc).strftime("%Y%m%d_%H%M")
+    return StreamingResponse(
+        io.BytesIO(data), media_type=media,
+        headers={"Content-Disposition": f'attachment; filename="{stem}_{stamp}.{ext}"'},
     )
 
 

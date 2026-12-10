@@ -231,6 +231,31 @@ export async function exportFullReport(
   return { blob, filename }
 }
 
+/** Exporta varios registros: xlsx = un libro con una hoja por registro; txt = un archivo por registro (ZIP si son varios). */
+export async function exportBatch(params: {
+  record_ids: string[]
+  format: 'xlsx' | 'txt'
+  include_rotd50: boolean
+  include_signal: boolean
+}): Promise<{ blob: Blob; filename: string }> {
+  const res = await fetch(`${BASE}/records/export-batch`, {
+    method: 'POST',
+    headers: { ...authHeader(), 'Content-Type': 'application/json' },
+    body: JSON.stringify(params),
+  })
+  if (!res.ok) {
+    let msg = `HTTP ${res.status}`
+    try {
+      const b = await res.json()
+      if (typeof b.detail === 'string') msg = b.detail
+    } catch {}
+    throw new Error(msg)
+  }
+  const dispo = res.headers.get('Content-Disposition') || ''
+  const match = /filename="?([^";]+)"?/i.exec(dispo)
+  return { blob: await res.blob(), filename: match?.[1] ?? `registros.${params.format}` }
+}
+
 export function triggerDownload(blob: Blob, filename: string): void {
   const url = URL.createObjectURL(blob)
   const a = document.createElement('a')

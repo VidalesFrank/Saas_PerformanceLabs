@@ -7,7 +7,7 @@ import { AppHeader } from '@/components/app-header'
 import { PageHero } from '@/components/ui/page-hero'
 import { useRequireAuth } from '@/lib/use-require-auth'
 import type { GMRecord } from '@/lib/ground-motion-types'
-import { deleteRecord, listRecords } from '@/lib/ground-motion-api'
+import { deleteRecord, exportBatch, listRecords, triggerDownload } from '@/lib/ground-motion-api'
 import ImportWizard from '@/components/ground-motion/ImportWizard'
 import { regionColor, soilTone, SOIL_TONE_CLASS } from '@/lib/region-colors'
 
@@ -141,6 +141,12 @@ function groupRecords(records: GMRecord[]): CampaignGroup[] {
 
 const MAX_COMPARE = 8
 const MIN_COMPARE = 2
+const MAX_EXPORT_SIGNALS = 20  // mismo límite que el backend (_MAX_EXPORT_SIGNALS)
+
+function hasRotD50(r: GMRecord): boolean {
+  const sa = (r.metadata_json as Record<string, unknown> | null)?.ceer_sa_rotd50
+  return Array.isArray(sa) && sa.length > 0
+}
 
 export default function GroundMotionListPage() {
   useRequireAuth()
@@ -156,8 +162,9 @@ export default function GroundMotionListPage() {
   const [activeComponent, setActiveComponent] = useState<string | 'all'>('all')
   const [collapsedRegions, setCollapsedRegions] = useState<Set<string>>(new Set())
 
-  // Modo comparación — permite seleccionar 2-8 registros para abrir /ground-motion/compare
-  const [selectMode, setSelectMode] = useState(false)
+  // Modos de selección: comparar (2-8 registros → /ground-motion/compare) o exportar (sin ese tope)
+  const [selectFor, setSelectFor] = useState<'compare' | 'export' | null>(null)
+  const selectMode = selectFor !== null
   const [selectedIds, setSelectedIds] = useState<Set<string>>(new Set())
 
   const toggleSelected = (id: string) => {
@@ -166,15 +173,15 @@ export default function GroundMotionListPage() {
       if (next.has(id)) {
         next.delete(id)
       } else {
-        if (next.size >= MAX_COMPARE) return prev
+        if (selectFor === 'compare' && next.size >= MAX_COMPARE) return prev
         next.add(id)
       }
       return next
     })
   }
   const clearSelection = () => setSelectedIds(new Set())
-  const exitSelectMode = () => { setSelectMode(false); clearSelection() }
-  const enterSelectMode = () => { setSelectMode(true) }
+  const exitSelectMode = () => { setSelectFor(null); clearSelection() }
+  const enterSelectMode = (mode: 'compare' | 'export') => { clearSelection(); setSelectFor(mode) }
   const goCompare = () => {
     if (selectedIds.size < MIN_COMPARE) return
     const ids = Array.from(selectedIds).join(',')
@@ -236,6 +243,17 @@ export default function GroundMotionListPage() {
     (acc, c) => acc + c.regions.reduce((a, r) => a + r.stations.reduce((x, s) => x + s.components.length, 0), 0),
     0,
   )
+
+  // ── Selección masiva para exportar (respeta los filtros activos) ──────────
+  const visibleStations = filtered.flatMap((c) => c.regions.flatMap((r) => r.stations))
+  const selectVisible = () =>
+    setSelectedIds(new Set(visibleStations.flatMap((s) => s.components.map((cmp) => cmp.record.id))))
+  // RotD50 es un dato de la estación: basta un componente para no repetir hojas.
+  const selectRotD50 = () =>
+    setSelectedIds(new Set(visibleStations.flatMap((s) => {
+      const cmp = s.components.find((x) => hasRotD50(x.record))
+      return cmp ? [cmp.record.id] : []
+    })))
 
   // ── Opciones de filtro disponibles ────────────────────────────────────────
   const availableRegions = useMemo(() => {
@@ -319,14 +337,24 @@ export default function GroundMotionListPage() {
                 Cancelar selección
               </button>
             ) : (
-              <button
-                onClick={enterSelectMode}
-                className="pl-cta-ghost"
-                title="Selecciona 2-8 registros para comparar sus espectros"
-              >
-                <span className="text-base leading-none">⇆</span>
-                Comparar registros
-              </button>
+              <>
+                <button
+                  onClick={() => enterSelectMode('compare')}
+                  className="pl-cta-ghost"
+                  title="Selecciona 2-8 registros para comparar sus espectros"
+                >
+                  <span className="text-base leading-none">⇆</span>
+                  Comparar registros
+                </button>
+                <button
+                  onClick={() => enterSelectMode('export')}
+                  className="pl-cta-ghost"
+                  title="Selecciona varios registros y descárgalos en Excel o TXT"
+                >
+                  <span className="text-base leading-none">⤓</span>
+                  Exportar registros
+                </button>
+              </>
             )}
             <button
               onClick={() => setShowWizard(true)}
@@ -477,8 +505,17 @@ export default function GroundMotionListPage() {
         </div>
       </div>
 
+      {selectFor === 'export' && (
+        <ExportBar
+          selectedIds={selectedIds}
+          onSelectVisible={selectVisible}
+          onSelectRotD50={selectRotD50}
+          onClear={clearSelection}
+        />
+      )}
+
       {/* Barra flotante de comparación */}
-      {selectMode && (
+      {selectFor === 'compare' && (
         <div className="fixed bottom-4 left-1/2 -translate-x-1/2 z-40 pl-glass rounded-xl border border-[var(--panel-muted)]/50 shadow-2xl px-4 py-3 flex items-center gap-4 min-w-[320px]">
           <div className="flex flex-col leading-tight">
             <span className="text-[10.5px] uppercase tracking-[0.14em] font-bold text-[var(--text-muted)]">
@@ -520,6 +557,88 @@ export default function GroundMotionListPage() {
           </div>
         </div>
       )}
+    </div>
+  )
+}
+
+// ── Barra flotante de exportación ───────────────────────────────────────────
+
+function ExportBar({
+  selectedIds, onSelectVisible, onSelectRotD50, onClear,
+}: {
+  selectedIds: Set<string>
+  onSelectVisible: () => void
+  onSelectRotD50: () => void
+  onClear: () => void
+}) {
+  const [rotd50, setRotd50] = useState(true)
+  const [signal, setSignal] = useState(false)
+  const [busy, setBusy]     = useState<'xlsx' | 'txt' | null>(null)
+  const [error, setError]   = useState<string | null>(null)
+
+  const n = selectedIds.size
+  const tooMany = signal && n > MAX_EXPORT_SIGNALS
+  const disabled = n === 0 || busy !== null || tooMany || !(rotd50 || signal)
+
+  async function download(format: 'xlsx' | 'txt') {
+    setBusy(format)
+    setError(null)
+    try {
+      const { blob, filename } = await exportBatch({
+        record_ids: Array.from(selectedIds), format, include_rotd50: rotd50, include_signal: signal,
+      })
+      triggerDownload(blob, filename)
+    } catch (e) {
+      setError(e instanceof Error ? e.message : 'No se pudo exportar.')
+    }
+    setBusy(null)
+  }
+
+  const linkCls = 'text-xs text-[var(--text-muted)] hover:text-[var(--text)] px-2 py-1 whitespace-nowrap'
+  const message = error
+    ?? (tooMany ? `Con la señal de tiempo el máximo es ${MAX_EXPORT_SIGNALS} registros a la vez.` : null)
+
+  return (
+    <div className="fixed bottom-4 left-1/2 -translate-x-1/2 z-40 w-max max-w-[95vw] bg-[var(--surface)] rounded-xl border border-[var(--panel-muted)]/50 shadow-2xl px-4 py-3 space-y-2">
+      <div className="flex flex-wrap items-center gap-x-5 gap-y-2">
+        <div className="flex flex-col leading-tight">
+          <span className="text-[10.5px] uppercase tracking-[0.14em] font-bold text-[var(--text-muted)]">Exportar</span>
+          <span className="text-sm font-bold text-[var(--text)] font-mono">{n} registro{n === 1 ? '' : 's'}</span>
+        </div>
+        <div className="flex items-center">
+          <button onClick={onSelectRotD50} className={linkCls} title="Un registro por cada estación visible que tiene espectro RotD50">
+            RotD50 (1 por estación)
+          </button>
+          <button onClick={onSelectVisible} className={linkCls} title="Todos los registros que cumplen los filtros">
+            Todos los visibles
+          </button>
+          <button onClick={onClear} disabled={n === 0} className={`${linkCls} disabled:opacity-40`}>Limpiar</button>
+        </div>
+        <div className="flex items-center gap-3 text-xs text-[var(--text)]">
+          <label className="flex items-center gap-1.5 cursor-pointer">
+            <input type="checkbox" checked={rotd50} onChange={(e) => setRotd50(e.target.checked)} />
+            Espectro RotD50
+          </label>
+          <label className="flex items-center gap-1.5 cursor-pointer">
+            <input type="checkbox" checked={signal} onChange={(e) => setSignal(e.target.checked)} />
+            Señal de tiempo
+          </label>
+        </div>
+        <div className="flex items-center gap-2">
+          {(['xlsx', 'txt'] as const).map((f) => (
+            <button
+              key={f}
+              onClick={() => download(f)}
+              disabled={disabled}
+              className="pl-cta-primary disabled:opacity-40 disabled:cursor-not-allowed"
+              style={{ background: 'linear-gradient(135deg, #22d3ee 0%, #3b82f6 100%)', padding: '8px 16px', fontSize: '12.5px' }}
+            >
+              {busy === f ? 'Generando…' : f === 'xlsx' ? 'Excel' : 'TXT'}
+            </button>
+          ))}
+        </div>
+      </div>
+      {message && <p role="alert" className="text-xs text-amber-500">{message}</p>}
     </div>
   )
 }

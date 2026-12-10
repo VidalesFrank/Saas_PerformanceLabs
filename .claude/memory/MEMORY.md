@@ -16,3 +16,5 @@
 - [Módulo Ground Motion Analysis](project_ground_motion_module.md) — Fase 1 completa (2026-09-04) + fix formato PEER/NGA real (2026-09-05): números pegados sin espacio + modo "serie envuelta" (flatten), 44 tests OK
 - [Calibración Modal OpenSees vs ETABS](project_module1_modal_calibration.md) — T1: 0.065s→0.187s (ETABS 0.246s); fix masa muros 69t/piso; factor restante 1.32× = secciones fisuradas NSR-10
 - [openseespywin requiere Python 3.12 en Windows](env-openseespy-windows-python312.md) — venv con 3.11 rompe TODA la API silenciosamente, no solo OpenSees
+- [Exportación múltiple de registros sísmicos](gm-export-batch-decisiones.md) — RotD50 es dato de estación (no se calcula), counts sin dividir por g, nombres sin distinguir mayúsculas, límites 500/20
+- [Tests de API requieren httpx2](env-tests-api-httpx2.md) — falta en .venv y requirements; pytest falla al recolectar
